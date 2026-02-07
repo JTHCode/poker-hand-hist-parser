@@ -1,0 +1,4327 @@
+Hand #2616964407 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:00:06 UTC
+Huron 6-max Seat #2 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Emsand1 ($5.93)
+Seat 4: PcklFngrs ($8.30)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: forthawk ($10.00)
+Emsand1 posts the small blind $0.05
+PcklFngrs posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+forthawk folds
+Arturinho15 folds
+aaabbbb folds
+Emsand1 calls $0.05
+PcklFngrs checks
+*** FLOP *** [Qc Jh 2s]
+Main pot $0.19 | Rake $0.01
+Emsand1 bets $0.10
+PcklFngrs raises $0.30 to $0.30
+Emsand1 calls $0.20
+*** TURN *** [Qc Jh 2s] [8s]
+Main pot $0.76 | Rake $0.04
+Emsand1 bets $0.20
+PcklFngrs raises $0.80 to $0.80
+Emsand1 calls $0.60
+*** RIVER *** [Qc Jh 2s 8s] [Tc]
+Main pot $2.28 | Rake $0.12
+Emsand1 checks
+PcklFngrs bets $1.14
+Emsand1 folds
+Uncalled bet ($1.14) returned to PcklFngrs
+PcklFngrs does not show
+*** SUMMARY ***
+Total pot $2.28 | Rake $0.12
+Seat 1: Arturinho15 folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 3: Emsand1 (small blind) folded on the River
+Seat 4: PcklFngrs (big blind) did not show and won $2.28
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 6: forthawk folded on the Pre-Flop and did not bet
+
+
+Hand #2616964374 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:00:09 UTC
+Washington 6-max Seat #3 is the button
+Seat 1: mnolan334 ($10.00)
+Seat 2: Trombinoid ($10.00)
+Seat 3: aamunraa ($10.50)
+Seat 4: BigJimandtheTwins ($8.78)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: adogmorg777 ($10.00)
+BigJimandtheTwins posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+mnolan334 folds
+Trombinoid raises $0.25 to $0.25
+aamunraa calls $0.25
+BigJimandtheTwins folds
+BPintoo96 folds
+*** FLOP *** [Ts Kc Kd]
+Main pot $0.62 | Rake $0.03
+Trombinoid checks
+aamunraa checks
+*** TURN *** [Ts Kc Kd] [4c]
+Main pot $0.62 | Rake $0.03
+Trombinoid checks
+aamunraa bets $0.40
+Trombinoid folds
+Uncalled bet ($0.40) returned to aamunraa
+aamunraa does not show
+*** SUMMARY ***
+Total pot $0.62 | Rake $0.03
+Seat 1: mnolan334 folded on the Pre-Flop and did not bet
+Seat 2: Trombinoid folded on the Turn
+Seat 3: aamunraa (button) did not show and won $0.62
+Seat 4: BigJimandtheTwins (small blind) folded on the Pre-Flop
+Seat 5: BPintoo96 (big blind) folded on the Pre-Flop
+Seat 6: adogmorg777 and did not bet
+
+
+Hand #2616964612 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:00:09 UTC
+East Palo Alto 6-max Seat #6 is the button
+Seat 1: Arturinho15 ($12.46)
+Seat 2: eHarmony47 ($10.05)
+Seat 3: Trombinoid ($10.00)
+Seat 4: aaabbbb ($11.84)
+Seat 5: BPintoo96 ($10.00)
+Arturinho15 posts the small blind $0.05
+eHarmony47 posts the big blind $0.10
+*** HOLE CARDS ***
+Trombinoid folds
+aaabbbb raises $0.20 to $0.20
+BPintoo96 folds
+Arturinho15 raises $0.85 to $0.90
+eHarmony47 folds
+aaabbbb calls $0.70
+*** FLOP *** [2c 6d Jc]
+Main pot $1.81 | Rake $0.09
+Arturinho15 bets $0.72
+aaabbbb folds
+Uncalled bet ($0.72) returned to Arturinho15
+Arturinho15 does not show
+*** SUMMARY ***
+Total pot $1.81 | Rake $0.09
+Seat 1: Arturinho15 (small blind) did not show and won $1.81
+Seat 2: eHarmony47 (big blind) folded on the Pre-Flop
+Seat 3: Trombinoid folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb folded on the Flop
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+
+
+Hand #2616964852 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:00:10 UTC
+Lemon Grove 6-max Seat #2 is the button
+Seat 1: Bizzlist ($8.05)
+Seat 2: aaabbbb ($10.00)
+Seat 5: eHarmony47 ($10.05)
+eHarmony47 posts the small blind $0.05
+Bizzlist posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+eHarmony47 folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Bizzlist (big blind) did not show and won $0.15
+Seat 2: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 5: eHarmony47 (small blind) folded on the Pre-Flop
+
+
+Hand #2616964774 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:00:13 UTC
+New Holland 6-max Seat #2 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: GPTMS ($10.00)
+Seat 3: eHarmony47 ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($14.76)
+Seat 6: Arturinho15 ($10.00)
+eHarmony47 posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Trombinoid raises $0.25 to $0.25
+Arturinho15 folds
+BPintoo96 folds
+GPTMS folds
+eHarmony47 folds
+aaabbbb folds
+Uncalled bet ($0.15) returned to Trombinoid
+Trombinoid does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 2: GPTMS (button) folded on the Pre-Flop and did not bet
+Seat 3: eHarmony47 (small blind) folded on the Pre-Flop
+Seat 4: aaabbbb (big blind) folded on the Pre-Flop
+Seat 5: Trombinoid did not show and won $0.25
+Seat 6: Arturinho15 folded on the Pre-Flop and did not bet
+
+
+Hand #2616964654 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:00:21 UTC
+Raceland 6-max Seat #5 is the button
+Seat 2: BPintoo96 ($12.26)
+Seat 4: aaabbbb ($19.00)
+Seat 5: Trombinoid ($10.00)
+Seat 6: eHarmony47 ($10.00)
+eHarmony47 posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb raises $0.20 to $0.20
+Trombinoid folds
+eHarmony47 folds
+BPintoo96 calls $0.10
+*** FLOP *** [3h 5d Js]
+Main pot $0.43 | Rake $0.02
+BPintoo96 checks
+aaabbbb bets $0.14
+BPintoo96 calls $0.14
+*** TURN *** [3h 5d Js] [4h]
+Main pot $0.70 | Rake $0.03
+BPintoo96 checks
+aaabbbb checks
+*** RIVER *** [3h 5d Js 4h] [6h]
+Main pot $0.70 | Rake $0.03
+BPintoo96 bets $0.54
+aaabbbb folds
+Uncalled bet ($0.54) returned to BPintoo96
+BPintoo96 does not show
+*** SUMMARY ***
+Total pot $0.70 | Rake $0.03
+Seat 2: BPintoo96 (big blind) did not show and won $0.70
+Seat 4: aaabbbb folded on the River
+Seat 5: Trombinoid (button) folded on the Pre-Flop and did not bet
+Seat 6: eHarmony47 (small blind) folded on the Pre-Flop
+
+
+Hand #2616964893 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:00:29 UTC
+Huron 6-max Seat #3 is the button
+Seat 1: Arturinho15 ($10.19)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Emsand1 ($10.00)
+Seat 4: PcklFngrs ($9.38)
+Seat 5: BPintoo96 ($12.80)
+Seat 6: forthawk ($10.00)
+PcklFngrs posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+forthawk folds
+Arturinho15 raises $0.25 to $0.25
+aaabbbb folds
+Emsand1 folds
+PcklFngrs folds
+BPintoo96 folds
+Uncalled bet ($0.15) returned to Arturinho15
+Arturinho15 does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Arturinho15 did not show and won $0.25
+Seat 2: aaabbbb folded on the Pre-Flop and did not bet
+Seat 3: Emsand1 (button) folded on the Pre-Flop and did not bet
+Seat 4: PcklFngrs (small blind) folded on the Pre-Flop
+Seat 5: BPintoo96 (big blind) folded on the Pre-Flop
+Seat 6: forthawk folded on the Pre-Flop and did not bet
+
+
+Hand #2616964963 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:00:34 UTC
+New Holland 6-max Seat #3 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: GPTMS ($10.00)
+Seat 3: eHarmony47 ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($14.91)
+Seat 6: Arturinho15 ($10.00)
+aaabbbb posts the small blind $0.05
+Trombinoid posts the big blind $0.10
+*** HOLE CARDS ***
+Arturinho15 folds
+BPintoo96 folds
+GPTMS folds
+eHarmony47 folds
+aaabbbb folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 2: GPTMS folded on the Pre-Flop and did not bet
+Seat 3: eHarmony47 (button) folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb (small blind) folded on the Pre-Flop
+Seat 5: Trombinoid (big blind) did not show and won $0.15
+Seat 6: Arturinho15 folded on the Pre-Flop and did not bet
+
+
+Hand #2616965051 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:00:48 UTC
+Huron 6-max Seat #4 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Emsand1 ($10.00)
+Seat 4: PcklFngrs ($9.33)
+Seat 5: BPintoo96 ($12.70)
+Seat 6: forthawk ($15.05)
+BPintoo96 posts the small blind $0.05
+forthawk posts the big blind $0.10
+*** HOLE CARDS ***
+Arturinho15 folds
+aaabbbb folds
+Emsand1 folds
+PcklFngrs raises $0.30 to $0.30
+BPintoo96 folds
+forthawk folds
+Uncalled bet ($0.20) returned to PcklFngrs
+PcklFngrs does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Arturinho15 folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb folded on the Pre-Flop and did not bet
+Seat 3: Emsand1 folded on the Pre-Flop and did not bet
+Seat 4: PcklFngrs (button) did not show and won $0.25
+Seat 5: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 6: forthawk (big blind) folded on the Pre-Flop
+
+
+Hand #2616964938 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:00:53 UTC
+Lemon Grove 6-max Seat #5 is the button
+Seat 1: Bizzlist ($8.10)
+Seat 2: aaabbbb ($12.06)
+Seat 5: eHarmony47 ($10.00)
+Bizzlist posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+eHarmony47 folds
+Bizzlist raises $0.25 to $0.30
+aaabbbb calls $0.20
+*** FLOP *** [As 2d Td]
+Main pot $0.57 | Rake $0.03
+Bizzlist bets $0.45
+aaabbbb calls $0.45
+*** TURN *** [As 2d Td] [Ah]
+Main pot $1.43 | Rake $0.07
+Bizzlist bets $1.50
+aaabbbb folds
+Uncalled bet ($1.50) returned to Bizzlist
+Bizzlist does not show
+*** SUMMARY ***
+Total pot $1.43 | Rake $0.07
+Seat 1: Bizzlist (small blind) did not show and won $1.43
+Seat 2: aaabbbb (big blind) folded on the Turn
+Seat 5: eHarmony47 (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616964757 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:00:58 UTC
+Merino 6-max Seat #5 is the button
+Seat 1: BPintoo96 ($15.08)
+Seat 2: Volodya777 ($10.00)
+Seat 5: aaabbbb ($10.36)
+Seat 6: Luckyshot7 ($4.87)
+Luckyshot7 posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+Volodya777 folds
+aaabbbb raises $0.20 to $0.20
+Luckyshot7 calls $0.15
+BPintoo96 calls $0.10
+*** FLOP *** [Kc Qh 4h]
+Main pot $0.57 | Rake $0.03
+Luckyshot7 checks
+BPintoo96 checks
+aaabbbb bets $0.33
+Luckyshot7 folds
+BPintoo96 calls $0.33
+*** TURN *** [Kc Qh 4h] [9s]
+Main pot $1.20 | Rake $0.06
+BPintoo96 checks
+aaabbbb checks
+*** RIVER *** [Kc Qh 4h 9s] [8c]
+Main pot $1.20 | Rake $0.06
+BPintoo96 bets $0.37
+aaabbbb calls $0.37
+*** SHOW DOWN ***
+Main pot $1.90 | Rake $0.10
+aaabbbb shows [Ah As]
+aaabbbb collected $1.90 from main pot
+*** SUMMARY ***
+Total pot $1.90 | Rake $0.10
+Seat 1: BPintoo96 (big blind) did not show and lost
+Seat 2: Volodya777 folded on the Pre-Flop and did not bet
+Seat 5: aaabbbb (button) showed [Ah As] and won $1.90 with OnePair [As Ah Kc Qh 9s]
+Seat 6: Luckyshot7 (small blind) folded on the Flop
+
+
+Hand #2616964792 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:01:06 UTC
+Goreville 9-max Seat #9 is the button
+Seat 1: DellyKing95 ($10.05)
+Seat 3: YoungPineapple ($4.05)
+Seat 4: HenryGuest ($10.00)
+Seat 8: Trombinoid ($18.17)
+Seat 9: eHarmony47 ($10.00)
+DellyKing95 posts the small blind $0.05
+YoungPineapple posts the big blind $0.10
+*** HOLE CARDS ***
+HenryGuest folds
+Trombinoid raises $0.25 to $0.25
+eHarmony47 folds
+DellyKing95 calls $0.20
+YoungPineapple folds
+*** FLOP *** [2h 5c 7d]
+Main pot $0.57 | Rake $0.03
+DellyKing95 checks
+Trombinoid checks
+*** TURN *** [2h 5c 7d] [9s]
+Main pot $0.57 | Rake $0.03
+DellyKing95 checks
+Trombinoid checks
+*** RIVER *** [2h 5c 7d 9s] [Qd]
+Main pot $0.57 | Rake $0.03
+DellyKing95 checks
+Trombinoid bets $0.30
+DellyKing95 folds
+Uncalled bet ($0.30) returned to Trombinoid
+Trombinoid does not show
+*** SUMMARY ***
+Total pot $0.57 | Rake $0.03
+Seat 1: DellyKing95 (small blind) folded on the River
+Seat 3: YoungPineapple (big blind) folded on the Pre-Flop
+Seat 4: HenryGuest folded on the Pre-Flop and did not bet
+Seat 8: Trombinoid did not show and won $0.57
+Seat 9: eHarmony47 (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616965242 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:01:13 UTC
+Lemon Grove 6-max Seat #1 is the button
+Seat 1: Bizzlist ($10.00)
+Seat 2: aaabbbb ($11.31)
+Seat 4: Jetfire ($10.00)
+Seat 5: eHarmony47 ($10.00)
+aaabbbb posts the small blind $0.05
+Jetfire posts the big blind $0.10
+*** HOLE CARDS ***
+eHarmony47 folds
+Bizzlist folds
+aaabbbb folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Bizzlist (button) folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb (small blind) folded on the Pre-Flop
+Seat 4: Jetfire (big blind) did not show and won $0.15
+Seat 5: eHarmony47 folded on the Pre-Flop and did not bet
+
+
+Hand #2616965098 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:01:14 UTC
+New Holland 6-max Seat #4 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: GPTMS ($10.00)
+Seat 3: eHarmony47 ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($14.96)
+Seat 6: Arturinho15 ($10.82)
+Trombinoid posts the small blind $0.05
+Arturinho15 posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+GPTMS folds
+eHarmony47 raises $0.25 to $0.25
+aaabbbb folds
+Trombinoid folds
+Arturinho15 folds
+Uncalled bet ($0.15) returned to eHarmony47
+eHarmony47 does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 2: GPTMS folded on the Pre-Flop and did not bet
+Seat 3: eHarmony47 did not show and won $0.25
+Seat 4: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 5: Trombinoid (small blind) folded on the Pre-Flop
+Seat 6: Arturinho15 (big blind) folded on the Pre-Flop
+
+
+Hand #2616965295 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:01:19 UTC
+Merino 6-max Seat #6 is the button
+Seat 1: BPintoo96 ($14.18)
+Seat 5: aaabbbb ($11.36)
+Seat 6: Luckyshot7 ($4.67)
+BPintoo96 posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Luckyshot7 raises $0.20 to $0.20
+BPintoo96 folds
+aaabbbb folds
+Uncalled bet ($0.10) returned to Luckyshot7
+Luckyshot7 does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 5: aaabbbb (big blind) folded on the Pre-Flop
+Seat 6: Luckyshot7 (button) did not show and won $0.25
+
+
+Hand #2616964920 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:01:24 UTC
+East Palo Alto 6-max Seat #1 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: eHarmony47 ($10.00)
+Seat 3: Trombinoid ($12.38)
+Seat 4: aaabbbb ($10.94)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: Volodya777 ($10.00)
+eHarmony47 posts the small blind $0.05
+Trombinoid posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb raises $0.20 to $0.20
+BPintoo96 folds
+Arturinho15 folds
+eHarmony47 folds
+Trombinoid raises $0.90 to $1.00
+aaabbbb calls $0.80
+*** FLOP *** [Ac 8d Js]
+Main pot $1.95 | Rake $0.10
+Trombinoid bets $0.65
+aaabbbb calls $0.65
+*** TURN *** [Ac 8d Js] [3h]
+Main pot $3.19 | Rake $0.16
+Trombinoid bets $1.84
+aaabbbb folds
+Uncalled bet ($1.84) returned to Trombinoid
+Trombinoid does not show
+*** SUMMARY ***
+Total pot $3.19 | Rake $0.16
+Seat 1: Arturinho15 (button) folded on the Pre-Flop and did not bet
+Seat 2: eHarmony47 (small blind) folded on the Pre-Flop
+Seat 3: Trombinoid (big blind) did not show and won $3.19
+Seat 4: aaabbbb folded on the Turn
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 6: Volodya777 and did not bet
+
+
+Hand #2616965397 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:01:29 UTC
+Lemon Grove 6-max Seat #2 is the button
+Seat 1: Bizzlist ($10.00)
+Seat 2: aaabbbb ($10.00)
+Seat 4: Jetfire ($10.05)
+Seat 5: eHarmony47 ($10.00)
+Jetfire posts the small blind $0.05
+eHarmony47 posts the big blind $0.10
+*** HOLE CARDS ***
+Bizzlist folds
+aaabbbb folds
+Jetfire folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Bizzlist folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 4: Jetfire (small blind) folded on the Pre-Flop
+Seat 5: eHarmony47 (big blind) did not show and won $0.15
+
+
+Hand #2616965192 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:01:31 UTC
+Huron 6-max Seat #5 is the button
+Seat 1: Arturinho15 ($10.34)
+Seat 2: aaabbbb ($10.27)
+Seat 3: Emsand1 ($10.00)
+Seat 4: PcklFngrs ($9.48)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: forthawk ($14.95)
+forthawk posts the small blind $0.05
+Arturinho15 posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb raises $0.20 to $0.20
+Emsand1 folds
+PcklFngrs calls $0.20
+BPintoo96 folds
+forthawk folds
+Arturinho15 calls $0.10
+*** FLOP *** [Qd Qc Jc]
+Main pot $0.62 | Rake $0.03
+Arturinho15 checks
+aaabbbb bets $0.21
+PcklFngrs folds
+Arturinho15 folds
+Uncalled bet ($0.21) returned to aaabbbb
+aaabbbb does not show
+*** SUMMARY ***
+Total pot $0.62 | Rake $0.03
+Seat 1: Arturinho15 (big blind) folded on the Flop
+Seat 2: aaabbbb did not show and won $0.62
+Seat 3: Emsand1 folded on the Pre-Flop and did not bet
+Seat 4: PcklFngrs folded on the Flop
+Seat 5: BPintoo96 (button) folded on the Pre-Flop and did not bet
+Seat 6: forthawk (small blind) folded on the Pre-Flop
+
+
+Hand #2616965415 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:01:34 UTC
+Merino 6-max Seat #1 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 5: aaabbbb ($11.26)
+Seat 6: Luckyshot7 ($4.82)
+aaabbbb posts the small blind $0.05
+Luckyshot7 posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+aaabbbb folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: BPintoo96 (button) folded on the Pre-Flop and did not bet
+Seat 5: aaabbbb (small blind) folded on the Pre-Flop
+Seat 6: Luckyshot7 (big blind) did not show and won $0.15
+
+
+Hand #2616965331 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:01:44 UTC
+Goreville 9-max Seat #1 is the button
+Seat 1: DellyKing95 ($10.00)
+Seat 3: YoungPineapple ($3.95)
+Seat 4: HenryGuest ($10.15)
+Seat 8: Trombinoid ($10.00)
+Seat 9: eHarmony47 ($10.00)
+YoungPineapple posts the small blind $0.05
+HenryGuest posts the big blind $0.10
+*** HOLE CARDS ***
+Trombinoid folds
+eHarmony47 folds
+DellyKing95 folds
+YoungPineapple calls $0.05
+HenryGuest checks
+*** FLOP *** [Tc 7d Kh]
+Main pot $0.19 | Rake $0.01
+YoungPineapple bets $0.20
+HenryGuest folds
+Uncalled bet ($0.20) returned to YoungPineapple
+YoungPineapple does not show
+*** SUMMARY ***
+Total pot $0.19 | Rake $0.01
+Seat 1: DellyKing95 (button) folded on the Pre-Flop and did not bet
+Seat 3: YoungPineapple (small blind) did not show and won $0.19
+Seat 4: HenryGuest (big blind) folded on the Flop
+Seat 8: Trombinoid folded on the Pre-Flop and did not bet
+Seat 9: eHarmony47 folded on the Pre-Flop and did not bet
+
+
+Hand #2616964797 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:01:46 UTC
+Ojai 6-max Seat #4 is the button
+Seat 1: aaabbbb ($10.90)
+Seat 2: Daemonized ($10.00)
+Seat 3: ZippyD ($10.00)
+Seat 4: Pater717 ($10.00)
+Seat 6: BPintoo96 ($10.00)
+BPintoo96 posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Daemonized folds
+ZippyD folds
+Pater717 folds
+BPintoo96 raises $0.25 to $0.30
+aaabbbb folds
+Uncalled bet ($0.20) returned to BPintoo96
+BPintoo96 does not show
+*** SUMMARY ***
+Total pot $0.20 | Rake $0.00
+Seat 1: aaabbbb (big blind) folded on the Pre-Flop
+Seat 2: Daemonized folded on the Pre-Flop and did not bet
+Seat 3: ZippyD folded on the Pre-Flop and did not bet
+Seat 4: Pater717 (button) folded on the Pre-Flop and did not bet
+Seat 6: BPintoo96 (small blind) did not show and won $0.20
+
+
+Hand #2616965585 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:01:55 UTC
+Lemon Grove 6-max Seat #4 is the button
+Seat 1: Bizzlist ($8.78)
+Seat 2: aaabbbb ($10.00)
+Seat 4: Jetfire ($10.00)
+Seat 5: eHarmony47 ($10.05)
+eHarmony47 posts the small blind $0.05
+Bizzlist posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Jetfire raises $0.23 to $0.23
+eHarmony47 folds
+Bizzlist folds
+Uncalled bet ($0.13) returned to Jetfire
+Jetfire does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Bizzlist (big blind) folded on the Pre-Flop
+Seat 2: aaabbbb folded on the Pre-Flop and did not bet
+Seat 4: Jetfire (button) did not show and won $0.25
+Seat 5: eHarmony47 (small blind) folded on the Pre-Flop
+
+
+Hand #2616965554 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:02:02 UTC
+East Palo Alto 6-max Seat #2 is the button
+Seat 1: Arturinho15 ($13.37)
+Seat 2: eHarmony47 ($10.00)
+Seat 3: Trombinoid ($13.92)
+Seat 4: aaabbbb ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: Volodya777 ($10.00)
+Trombinoid posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+Arturinho15 raises $0.25 to $0.25
+eHarmony47 folds
+Trombinoid folds
+aaabbbb folds
+Uncalled bet ($0.15) returned to Arturinho15
+Arturinho15 does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Arturinho15 did not show and won $0.25
+Seat 2: eHarmony47 (button) folded on the Pre-Flop and did not bet
+Seat 3: Trombinoid (small blind) folded on the Pre-Flop
+Seat 4: aaabbbb (big blind) folded on the Pre-Flop
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 6: Volodya777 and did not bet
+
+
+Hand #2616965837 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:02:03 UTC
+Ojai 6-max Seat #6 is the button
+Seat 1: aaabbbb ($10.80)
+Seat 2: Daemonized ($10.37)
+Seat 3: ZippyD ($12.18)
+Seat 6: BPintoo96 ($10.00)
+aaabbbb posts the small blind $0.05
+Daemonized posts the big blind $0.10
+*** HOLE CARDS ***
+ZippyD raises $0.22 to $0.22
+BPintoo96 folds
+aaabbbb folds
+Daemonized folds
+Uncalled bet ($0.12) returned to ZippyD
+ZippyD does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: aaabbbb (small blind) folded on the Pre-Flop
+Seat 2: Daemonized (big blind) folded on the Pre-Flop
+Seat 3: ZippyD did not show and won $0.25
+Seat 6: BPintoo96 (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616965590 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:02:07 UTC
+Huron 6-max Seat #6 is the button
+Seat 1: Arturinho15 ($10.14)
+Seat 2: aaabbbb ($10.69)
+Seat 3: Emsand1 ($10.00)
+Seat 4: PcklFngrs ($9.28)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: forthawk ($10.00)
+Arturinho15 posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Emsand1 folds
+PcklFngrs raises $0.30 to $0.30
+BPintoo96 folds
+forthawk folds
+Arturinho15 raises $0.85 to $0.90
+aaabbbb folds
+PcklFngrs folds
+Uncalled bet ($0.60) returned to Arturinho15
+Arturinho15 does not show
+*** SUMMARY ***
+Total pot $0.70 | Rake $0.00
+Seat 1: Arturinho15 (small blind) did not show and won $0.70
+Seat 2: aaabbbb (big blind) folded on the Pre-Flop
+Seat 3: Emsand1 folded on the Pre-Flop and did not bet
+Seat 4: PcklFngrs folded on the Pre-Flop
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 6: forthawk (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616964997 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:02:19 UTC
+Raceland 6-max Seat #6 is the button
+Seat 2: BPintoo96 ($12.62)
+Seat 3: Jetfire ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($10.10)
+Seat 6: eHarmony47 ($10.00)
+BPintoo96 posts the small blind $0.05
+Jetfire posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Trombinoid raises $0.25 to $0.25
+eHarmony47 raises $0.90 to $0.90
+BPintoo96 folds
+Jetfire folds
+Trombinoid raises $1.75 to $2.00
+eHarmony47 calls $1.10
+*** FLOP *** [Ts 7c 9d]
+Main pot $3.95 | Rake $0.20
+Trombinoid bets $1.03
+eHarmony47 calls $1.03
+*** TURN *** [Ts 7c 9d] [Jc]
+Main pot $5.90 | Rake $0.31
+Trombinoid checks
+eHarmony47 checks
+*** RIVER *** [Ts 7c 9d Jc] [2c]
+Main pot $5.90 | Rake $0.31
+Trombinoid bets $7.07 and is all-in
+eHarmony47 calls $6.97 and is all-in
+Uncalled bet ($0.10) returned to Trombinoid
+*** SHOW DOWN ***
+Main pot $19.15 | Rake $1.00
+Trombinoid shows [Tc Kc]
+eHarmony47 shows [Qc Qd]
+Trombinoid collected $19.15 from main pot
+*** SUMMARY ***
+Total pot $19.15 | Rake $1.00
+Seat 2: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 3: Jetfire (big blind) folded on the Pre-Flop
+Seat 4: aaabbbb folded on the Pre-Flop and did not bet
+Seat 5: Trombinoid showed [Tc Kc] and won $19.15 with Flush [Kc Jc Tc 7c 2c]
+Seat 6: eHarmony47 (button) showed [Qc Qd] and lost
+
+
+Hand #2616965396 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:02:23 UTC
+New Holland 6-max Seat #5 is the button
+Seat 1: BPintoo96 ($10.63)
+Seat 2: GPTMS ($10.00)
+Seat 3: eHarmony47 ($10.15)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($14.91)
+Seat 6: Arturinho15 ($10.72)
+Arturinho15 posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+GPTMS folds
+eHarmony47 raises $0.25 to $0.25
+aaabbbb folds
+Trombinoid raises $0.70 to $0.70
+Arturinho15 folds
+BPintoo96 folds
+eHarmony47 raises $2.00 to $2.25
+Trombinoid folds
+Uncalled bet ($1.55) returned to eHarmony47
+eHarmony47 does not show
+*** SUMMARY ***
+Total pot $1.55 | Rake $0.00
+Seat 1: BPintoo96 (big blind) folded on the Pre-Flop
+Seat 2: GPTMS folded on the Pre-Flop and did not bet
+Seat 3: eHarmony47 did not show and won $1.55
+Seat 4: aaabbbb folded on the Pre-Flop and did not bet
+Seat 5: Trombinoid (button) folded on the Pre-Flop
+Seat 6: Arturinho15 (small blind) folded on the Pre-Flop
+
+
+Hand #2616965612 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:02:26 UTC
+Merino 6-max Seat #5 is the button
+Seat 1: BPintoo96 ($14.13)
+Seat 2: Jetfire ($10.00)
+Seat 5: aaabbbb ($11.21)
+Seat 6: Luckyshot7 ($4.87)
+Luckyshot7 posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb raises $0.20 to $0.20
+Luckyshot7 calls $0.15
+BPintoo96 folds
+*** FLOP *** [Qd 7h 3c]
+Main pot $0.48 | Rake $0.02
+Luckyshot7 bets $0.10
+aaabbbb raises $0.33 to $0.33
+Luckyshot7 calls $0.23
+*** TURN *** [Qd 7h 3c] [9c]
+Main pot $1.11 | Rake $0.05
+Luckyshot7 checks
+aaabbbb bets $1.16
+Luckyshot7 folds
+Uncalled bet ($1.16) returned to aaabbbb
+aaabbbb does not show
+*** SUMMARY ***
+Total pot $1.11 | Rake $0.05
+Seat 1: BPintoo96 (big blind) folded on the Pre-Flop
+Seat 2: Jetfire and did not bet
+Seat 5: aaabbbb (button) did not show and won $1.11
+Seat 6: Luckyshot7 (small blind) folded on the Turn
+
+
+Hand #2616966038 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:02:28 UTC
+Huron 6-max Seat #1 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: aaabbbb ($10.59)
+Seat 3: Emsand1 ($4.73)
+Seat 4: PcklFngrs ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: forthawk ($10.00)
+aaabbbb posts the small blind $0.05
+Emsand1 posts the big blind $0.10
+*** HOLE CARDS ***
+PcklFngrs folds
+BPintoo96 folds
+forthawk folds
+Arturinho15 folds
+aaabbbb folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Arturinho15 (button) folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb (small blind) folded on the Pre-Flop
+Seat 3: Emsand1 (big blind) did not show and won $0.15
+Seat 4: PcklFngrs folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 6: forthawk folded on the Pre-Flop and did not bet
+
+
+Hand #2616965870 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:02:33 UTC
+Washington 6-max Seat #4 is the button
+Seat 1: mnolan334 ($10.00)
+Seat 2: Trombinoid ($10.00)
+Seat 3: aamunraa ($10.00)
+Seat 4: BigJimandtheTwins ($10.00)
+Seat 5: BPintoo96 ($13.60)
+Seat 6: adogmorg777 ($4.50)
+BPintoo96 posts the small blind $0.05
+adogmorg777 posts the big blind $0.10
+*** HOLE CARDS ***
+mnolan334 folds
+Trombinoid folds
+aamunraa folds
+BigJimandtheTwins folds
+BPintoo96 raises $0.25 to $0.30
+adogmorg777 raises $4.40 to $4.50 and is all-in
+BPintoo96 folds
+Uncalled bet ($4.20) returned to adogmorg777
+adogmorg777 does not show
+*** SUMMARY ***
+Total pot $0.60 | Rake $0.00
+Seat 1: mnolan334 folded on the Pre-Flop and did not bet
+Seat 2: Trombinoid folded on the Pre-Flop and did not bet
+Seat 3: aamunraa folded on the Pre-Flop and did not bet
+Seat 4: BigJimandtheTwins (button) folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 6: adogmorg777 (big blind) did not show and won $0.60
+
+
+Hand #2616966020 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:02:34 UTC
+Ojai 6-max Seat #1 is the button
+Seat 1: aaabbbb ($10.00)
+Seat 2: Daemonized ($10.27)
+Seat 3: ZippyD ($12.33)
+Seat 6: BPintoo96 ($10.00)
+Daemonized posts the small blind $0.05
+ZippyD posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+aaabbbb folds
+Daemonized raises $0.15 to $0.20
+ZippyD folds
+Uncalled bet ($0.10) returned to Daemonized
+Daemonized does not show
+*** SUMMARY ***
+Total pot $0.20 | Rake $0.00
+Seat 1: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 2: Daemonized (small blind) did not show and won $0.20
+Seat 3: ZippyD (big blind) folded on the Pre-Flop
+Seat 6: BPintoo96 folded on the Pre-Flop and did not bet
+
+
+Hand #2616965954 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:02:36 UTC
+Lemon Grove 6-max Seat #5 is the button
+Seat 1: Bizzlist ($8.68)
+Seat 2: aaabbbb ($11.26)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Jetfire ($10.00)
+Seat 5: eHarmony47 ($10.00)
+Bizzlist posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Jetfire folds
+eHarmony47 folds
+Bizzlist folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Bizzlist (small blind) folded on the Pre-Flop
+Seat 2: aaabbbb (big blind) did not show and won $0.15
+Seat 3: Suwayyah and did not bet
+Seat 4: Jetfire folded on the Pre-Flop and did not bet
+Seat 5: eHarmony47 (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616965823 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:02:51 UTC
+Goreville 9-max Seat #3 is the button
+Seat 1: DellyKing95 ($10.00)
+Seat 3: YoungPineapple ($4.04)
+Seat 4: HenryGuest ($10.05)
+Seat 8: Trombinoid ($18.49)
+Seat 9: eHarmony47 ($10.00)
+HenryGuest posts the small blind $0.05
+Trombinoid posts the big blind $0.10
+*** HOLE CARDS ***
+eHarmony47 folds
+DellyKing95 folds
+YoungPineapple calls $0.10
+HenryGuest folds
+Trombinoid checks
+*** FLOP *** [Ac 4d 3d]
+Main pot $0.24 | Rake $0.01
+Trombinoid checks
+YoungPineapple checks
+*** TURN *** [Ac 4d 3d] [Jh]
+Main pot $0.24 | Rake $0.01
+Trombinoid checks
+YoungPineapple bets $0.12
+Trombinoid folds
+Uncalled bet ($0.12) returned to YoungPineapple
+YoungPineapple does not show
+*** SUMMARY ***
+Total pot $0.24 | Rake $0.01
+Seat 1: DellyKing95 folded on the Pre-Flop and did not bet
+Seat 3: YoungPineapple (button) did not show and won $0.24
+Seat 4: HenryGuest (small blind) folded on the Pre-Flop
+Seat 8: Trombinoid (big blind) folded on the Turn
+Seat 9: eHarmony47 folded on the Pre-Flop and did not bet
+
+
+Hand #2616965999 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:02:52 UTC
+East Palo Alto 6-max Seat #3 is the button
+Seat 1: Arturinho15 ($13.52)
+Seat 2: eHarmony47 ($10.00)
+Seat 3: Trombinoid ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: BPintoo96 ($14.72)
+Seat 6: Volodya777 ($10.00)
+aaabbbb posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+Arturinho15 raises $0.25 to $0.25
+eHarmony47 folds
+Trombinoid folds
+aaabbbb folds
+BPintoo96 folds
+Uncalled bet ($0.15) returned to Arturinho15
+Arturinho15 does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Arturinho15 did not show and won $0.25
+Seat 2: eHarmony47 folded on the Pre-Flop and did not bet
+Seat 3: Trombinoid (button) folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb (small blind) folded on the Pre-Flop
+Seat 5: BPintoo96 (big blind) folded on the Pre-Flop
+Seat 6: Volodya777 and did not bet
+
+
+Hand #2616966290 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:03:01 UTC
+Huron 6-max Seat #2 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Emsand1 ($4.78)
+Seat 4: PcklFngrs ($8.98)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: forthawk ($10.00)
+Emsand1 posts the small blind $0.05
+PcklFngrs posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+forthawk folds
+Arturinho15 folds
+aaabbbb folds
+Emsand1 folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Arturinho15 folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 3: Emsand1 (small blind) folded on the Pre-Flop
+Seat 4: PcklFngrs (big blind) did not show and won $0.15
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 6: forthawk folded on the Pre-Flop and did not bet
+
+
+Hand #2616966174 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:03:09 UTC
+Raceland 6-max Seat #2 is the button
+Seat 1: Suwayyah ($10.00)
+Seat 2: BPintoo96 ($10.00)
+Seat 3: Jetfire ($10.00)
+Seat 4: aaabbbb ($18.66)
+Seat 5: Trombinoid ($19.25)
+Seat 6: eHarmony47 ($10.00)
+Jetfire posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Trombinoid raises $0.25 to $0.25
+eHarmony47 folds
+BPintoo96 folds
+Jetfire folds
+aaabbbb calls $0.15
+*** FLOP *** [3h Th As]
+Main pot $0.53 | Rake $0.02
+aaabbbb checks
+Trombinoid bets $0.27
+aaabbbb folds
+Uncalled bet ($0.27) returned to Trombinoid
+Trombinoid does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Seat 1: Suwayyah and did not bet
+Seat 2: BPintoo96 (button) folded on the Pre-Flop and did not bet
+Seat 3: Jetfire (small blind) folded on the Pre-Flop
+Seat 4: aaabbbb (big blind) folded on the Flop
+Seat 5: Trombinoid did not show and won $0.53
+Seat 6: eHarmony47 folded on the Pre-Flop and did not bet
+
+
+Hand #2616966366 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:03:15 UTC
+Ojai 6-max Seat #2 is the button
+Seat 1: aaabbbb ($10.00)
+Seat 2: Daemonized ($10.37)
+Seat 3: ZippyD ($12.23)
+Seat 6: BPintoo96 ($10.10)
+ZippyD posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Daemonized raises $0.20 to $0.20
+ZippyD calls $0.15
+BPintoo96 folds
+*** FLOP *** [7d Kc 2c]
+Main pot $0.48 | Rake $0.02
+ZippyD bets $0.25
+Daemonized folds
+Uncalled bet ($0.25) returned to ZippyD
+ZippyD does not show
+*** SUMMARY ***
+Total pot $0.48 | Rake $0.02
+Seat 1: aaabbbb folded on the Pre-Flop and did not bet
+Seat 2: Daemonized (button) folded on the Flop
+Seat 3: ZippyD (small blind) did not show and won $0.48
+Seat 6: BPintoo96 (big blind) folded on the Pre-Flop
+
+
+Hand #2616966545 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:03:19 UTC
+East Palo Alto 6-max Seat #4 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: eHarmony47 ($10.00)
+Seat 3: Trombinoid ($13.87)
+Seat 4: aaabbbb ($10.00)
+Seat 5: BPintoo96 ($14.62)
+Seat 6: Volodya777 ($10.00)
+BPintoo96 posts the small blind $0.05
+Volodya777 posts the big blind $0.10
+*** HOLE CARDS ***
+Arturinho15 folds
+eHarmony47 folds
+Trombinoid raises $0.25 to $0.25
+aaabbbb folds
+BPintoo96 folds
+Volodya777 folds
+Uncalled bet ($0.15) returned to Trombinoid
+Trombinoid does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Arturinho15 folded on the Pre-Flop and did not bet
+Seat 2: eHarmony47 folded on the Pre-Flop and did not bet
+Seat 3: Trombinoid did not show and won $0.25
+Seat 4: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 6: Volodya777 (big blind) folded on the Pre-Flop
+
+
+Hand #2616966250 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:03:26 UTC
+Merino 6-max Seat #6 is the button
+Seat 1: BPintoo96 ($14.03)
+Seat 2: Jetfire ($10.00)
+Seat 4: Suwayyah ($10.00)
+Seat 5: aaabbbb ($10.00)
+Seat 6: Luckyshot7 ($4.34)
+BPintoo96 posts the small blind $0.05
+Jetfire posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Luckyshot7 raises $0.20 to $0.20
+BPintoo96 folds
+Jetfire calls $0.10
+*** FLOP *** [3d Ac 2s]
+Main pot $0.43 | Rake $0.02
+Jetfire checks
+Luckyshot7 checks
+*** TURN *** [3d Ac 2s] [Qs]
+Main pot $0.43 | Rake $0.02
+Jetfire checks
+Luckyshot7 checks
+*** RIVER *** [3d Ac 2s Qs] [2h]
+Main pot $0.43 | Rake $0.02
+Jetfire bets $0.36
+Luckyshot7 folds
+Uncalled bet ($0.36) returned to Jetfire
+Jetfire does not show
+*** SUMMARY ***
+Total pot $0.43 | Rake $0.02
+Seat 1: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 2: Jetfire (big blind) did not show and won $0.43
+Seat 4: Suwayyah and did not bet
+Seat 5: aaabbbb folded on the Pre-Flop and did not bet
+Seat 6: Luckyshot7 (button) folded on the River
+
+
+Hand #2616966214 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:03:31 UTC
+New Holland 6-max Seat #6 is the button
+Seat 1: BPintoo96 ($10.53)
+Seat 2: GPTMS ($10.00)
+Seat 3: eHarmony47 ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($10.00)
+Seat 6: Arturinho15 ($10.67)
+BPintoo96 posts the small blind $0.05
+GPTMS posts the big blind $0.10
+*** HOLE CARDS ***
+eHarmony47 folds
+aaabbbb folds
+Trombinoid folds
+Arturinho15 raises $0.25 to $0.25
+BPintoo96 folds
+GPTMS calls $0.15
+*** FLOP *** [Qh Td Th]
+Main pot $0.53 | Rake $0.02
+GPTMS checks
+Arturinho15 checks
+*** TURN *** [Qh Td Th] [Tc]
+Main pot $0.53 | Rake $0.02
+GPTMS checks
+Arturinho15 bets $0.41
+GPTMS folds
+Uncalled bet ($0.41) returned to Arturinho15
+Arturinho15 does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Seat 1: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 2: GPTMS (big blind) folded on the Turn
+Seat 3: eHarmony47 folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb folded on the Pre-Flop and did not bet
+Seat 5: Trombinoid folded on the Pre-Flop and did not bet
+Seat 6: Arturinho15 (button) did not show and won $0.53
+
+
+Hand #2616966527 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:03:36 UTC
+Goreville 9-max Seat #4 is the button
+Seat 1: DellyKing95 ($10.00)
+Seat 3: YoungPineapple ($4.18)
+Seat 4: HenryGuest ($10.00)
+Seat 8: Trombinoid ($18.39)
+Seat 9: eHarmony47 ($12.86)
+Trombinoid posts the small blind $0.05
+eHarmony47 posts the big blind $0.10
+*** HOLE CARDS ***
+DellyKing95 folds
+YoungPineapple calls $0.10
+HenryGuest folds
+Trombinoid folds
+eHarmony47 checks
+*** FLOP *** [8d 2c Kd]
+Main pot $0.24 | Rake $0.01
+eHarmony47 checks
+YoungPineapple bets $0.12
+eHarmony47 folds
+Uncalled bet ($0.12) returned to YoungPineapple
+YoungPineapple does not show
+*** SUMMARY ***
+Total pot $0.24 | Rake $0.01
+Seat 1: DellyKing95 folded on the Pre-Flop and did not bet
+Seat 3: YoungPineapple did not show and won $0.24
+Seat 4: HenryGuest (button) folded on the Pre-Flop and did not bet
+Seat 8: Trombinoid (small blind) folded on the Pre-Flop
+Seat 9: eHarmony47 (big blind) folded on the Flop
+
+
+Hand #2616966371 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:03:38 UTC
+Lemon Grove 6-max Seat #1 is the button
+Seat 1: Bizzlist ($8.63)
+Seat 2: aaabbbb ($11.31)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Jetfire ($10.00)
+Seat 5: eHarmony47 ($10.00)
+aaabbbb posts the small blind $0.05
+Suwayyah posts the big blind $0.10
+*** HOLE CARDS ***
+Jetfire folds
+eHarmony47 raises $0.25 to $0.25
+Bizzlist calls $0.25
+aaabbbb folds
+Suwayyah folds
+*** FLOP *** [2c 6d 5h]
+Main pot $0.62 | Rake $0.03
+eHarmony47 checks
+Bizzlist bets $0.48
+eHarmony47 folds
+Uncalled bet ($0.48) returned to Bizzlist
+Bizzlist does not show
+*** SUMMARY ***
+Total pot $0.62 | Rake $0.03
+Seat 1: Bizzlist (button) did not show and won $0.62
+Seat 2: aaabbbb (small blind) folded on the Pre-Flop
+Seat 3: Suwayyah (big blind) folded on the Pre-Flop
+Seat 4: Jetfire folded on the Pre-Flop and did not bet
+Seat 5: eHarmony47 folded on the Flop
+
+
+Hand #2616966332 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:03:43 UTC
+Washington 6-max Seat #5 is the button
+Seat 1: mnolan334 ($11.89)
+Seat 2: Trombinoid ($10.00)
+Seat 3: aamunraa ($10.00)
+Seat 4: BigJimandtheTwins ($6.85)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: adogmorg777 ($4.80)
+adogmorg777 posts the small blind $0.05
+mnolan334 posts the big blind $0.10
+*** HOLE CARDS ***
+Trombinoid folds
+aamunraa folds
+BigJimandtheTwins raises $0.22 to $0.22
+BPintoo96 folds
+adogmorg777 calls $0.17
+mnolan334 folds
+*** FLOP *** [9d 6h Jd]
+Main pot $0.52 | Rake $0.02
+adogmorg777 checks
+BigJimandtheTwins bets $0.17
+adogmorg777 calls $0.17
+*** TURN *** [9d 6h Jd] [5d]
+Main pot $0.84 | Rake $0.04
+adogmorg777 checks
+BigJimandtheTwins checks
+*** RIVER *** [9d 6h Jd 5d] [Kc]
+Main pot $0.84 | Rake $0.04
+adogmorg777 checks
+BigJimandtheTwins bets $0.27
+adogmorg777 calls $0.27
+*** SHOW DOWN ***
+Main pot $1.35 | Rake $0.07
+adogmorg777 shows [7c 9s]
+adogmorg777 collected $1.35 from main pot
+*** SUMMARY ***
+Total pot $1.35 | Rake $0.07
+Seat 1: mnolan334 (big blind) folded on the Pre-Flop
+Seat 2: Trombinoid folded on the Pre-Flop and did not bet
+Seat 3: aamunraa folded on the Pre-Flop and did not bet
+Seat 4: BigJimandtheTwins did not show and lost
+Seat 5: BPintoo96 (button) folded on the Pre-Flop and did not bet
+Seat 6: adogmorg777 (small blind) showed [7c 9s] and won $1.35 with OnePair [9s 9d Kc Jd 7c]
+
+
+Hand #2616966675 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:03:47 UTC
+Huron 6-max Seat #3 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Emsand1 ($4.73)
+Seat 4: PcklFngrs ($9.03)
+Seat 5: BPintoo96 ($12.65)
+Seat 6: forthawk ($10.00)
+PcklFngrs posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+forthawk folds
+Arturinho15 folds
+aaabbbb folds
+Emsand1 calls $0.10
+PcklFngrs folds
+BPintoo96 checks
+*** FLOP *** [5h 9c Td]
+Main pot $0.24 | Rake $0.01
+BPintoo96 checks
+Emsand1 checks
+*** TURN *** [5h 9c Td] [5c]
+Main pot $0.24 | Rake $0.01
+BPintoo96 checks
+Emsand1 checks
+*** RIVER *** [5h 9c Td 5c] [Ts]
+Main pot $0.24 | Rake $0.01
+BPintoo96 checks
+Emsand1 checks
+*** SHOW DOWN ***
+Main pot $0.24 | Rake $0.01
+Emsand1 shows [6d 6h]
+Emsand1 collected $0.24 from main pot
+*** SUMMARY ***
+Total pot $0.24 | Rake $0.01
+Seat 1: Arturinho15 folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb folded on the Pre-Flop and did not bet
+Seat 3: Emsand1 (button) showed [6d 6h] and won $0.24 with TwoPair [Ts Td 6h 6d 9c]
+Seat 4: PcklFngrs (small blind) folded on the Pre-Flop
+Seat 5: BPintoo96 (big blind) did not show and lost
+Seat 6: forthawk folded on the Pre-Flop and did not bet
+
+
+Hand #2616967111 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:03:49 UTC
+Lemon Grove 6-max Seat #2 is the button
+Seat 1: Bizzlist ($10.00)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Jetfire ($10.15)
+Seat 5: eHarmony47 ($10.00)
+Suwayyah posts the small blind $0.05
+Jetfire posts the big blind $0.10
+*** HOLE CARDS ***
+eHarmony47 folds
+Bizzlist folds
+aaabbbb folds
+Suwayyah folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Bizzlist folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 3: Suwayyah (small blind) folded on the Pre-Flop
+Seat 4: Jetfire (big blind) did not show and won $0.15
+Seat 5: eHarmony47 folded on the Pre-Flop and did not bet
+
+
+Hand #2616967015 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:03:54 UTC
+New Holland 6-max Seat #1 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: GPTMS ($10.00)
+Seat 3: eHarmony47 ($11.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($10.00)
+Seat 6: Arturinho15 ($10.00)
+GPTMS posts the small blind $0.05
+eHarmony47 posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Trombinoid folds
+Arturinho15 folds
+BPintoo96 folds
+GPTMS folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: BPintoo96 (button) folded on the Pre-Flop and did not bet
+Seat 2: GPTMS (small blind) folded on the Pre-Flop
+Seat 3: eHarmony47 (big blind) did not show and won $0.15
+Seat 4: aaabbbb folded on the Pre-Flop and did not bet
+Seat 5: Trombinoid folded on the Pre-Flop and did not bet
+Seat 6: Arturinho15 folded on the Pre-Flop and did not bet
+
+
+Hand #2616966769 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:04:00 UTC
+Raceland 6-max Seat #3 is the button
+Seat 1: Suwayyah ($10.00)
+Seat 2: BPintoo96 ($10.00)
+Seat 3: Jetfire ($10.00)
+Seat 4: aaabbbb ($18.41)
+Seat 5: Trombinoid ($19.53)
+Seat 6: eHarmony47 ($10.00)
+aaabbbb posts the small blind $0.05
+Trombinoid posts the big blind $0.10
+*** HOLE CARDS ***
+eHarmony47 folds
+BPintoo96 folds
+Jetfire raises $0.23 to $0.23
+aaabbbb folds
+Trombinoid calls $0.13
+*** FLOP *** [8h Js Jh]
+Main pot $0.49 | Rake $0.02
+Trombinoid checks
+Jetfire bets $0.16
+Trombinoid raises $0.57 to $0.57
+Jetfire folds
+Uncalled bet ($0.41) returned to Trombinoid
+Trombinoid does not show
+*** SUMMARY ***
+Total pot $0.79 | Rake $0.04
+Seat 1: Suwayyah and did not bet
+Seat 2: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 3: Jetfire (button) folded on the Flop
+Seat 4: aaabbbb (small blind) folded on the Pre-Flop
+Seat 5: Trombinoid (big blind) did not show and won $0.79
+Seat 6: eHarmony47 folded on the Pre-Flop and did not bet
+
+
+Hand #2616966957 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:04:01 UTC
+Merino 6-max Seat #1 is the button
+Seat 1: BPintoo96 ($13.98)
+Seat 2: Jetfire ($10.23)
+Seat 4: Suwayyah ($10.00)
+Seat 5: aaabbbb ($10.00)
+Seat 6: Luckyshot7 ($10.00)
+Jetfire posts the small blind $0.05
+Suwayyah posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Luckyshot7 folds
+BPintoo96 raises $0.25 to $0.25
+Jetfire raises $0.95 to $1.00
+Suwayyah folds
+BPintoo96 raises $1.95 to $2.20
+Jetfire folds
+Uncalled bet ($1.20) returned to BPintoo96
+BPintoo96 does not show
+*** SUMMARY ***
+Total pot $2.10 | Rake $0.00
+Seat 1: BPintoo96 (button) did not show and won $2.10
+Seat 2: Jetfire (small blind) folded on the Pre-Flop
+Seat 4: Suwayyah (big blind) folded on the Pre-Flop
+Seat 5: aaabbbb folded on the Pre-Flop and did not bet
+Seat 6: Luckyshot7 folded on the Pre-Flop and did not bet
+
+
+Hand #2616966846 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:04:05 UTC
+Ojai 6-max Seat #3 is the button
+Seat 1: aaabbbb ($10.75)
+Seat 2: Daemonized ($10.00)
+Seat 3: ZippyD ($10.00)
+Seat 6: BPintoo96 ($10.00)
+BPintoo96 posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Daemonized folds
+ZippyD folds
+BPintoo96 raises $0.25 to $0.30
+aaabbbb raises $0.90 to $1.00
+BPintoo96 folds
+Uncalled bet ($0.70) returned to aaabbbb
+aaabbbb does not show
+*** SUMMARY ***
+Total pot $0.60 | Rake $0.00
+Seat 1: aaabbbb (big blind) did not show and won $0.60
+Seat 2: Daemonized folded on the Pre-Flop and did not bet
+Seat 3: ZippyD (button) folded on the Pre-Flop and did not bet
+Seat 6: BPintoo96 (small blind) folded on the Pre-Flop
+
+
+Hand #2616967276 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:04:14 UTC
+Lemon Grove 6-max Seat #3 is the button
+Seat 1: Bizzlist ($10.00)
+Seat 2: aaabbbb ($11.26)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Jetfire ($10.20)
+Seat 5: eHarmony47 ($10.00)
+Jetfire posts the small blind $0.05
+eHarmony47 posts the big blind $0.10
+*** HOLE CARDS ***
+Bizzlist folds
+aaabbbb raises $0.20 to $0.20
+Suwayyah folds
+Jetfire folds
+eHarmony47 folds
+Uncalled bet ($0.10) returned to aaabbbb
+aaabbbb does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Bizzlist folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb did not show and won $0.25
+Seat 3: Suwayyah (button) folded on the Pre-Flop and did not bet
+Seat 4: Jetfire (small blind) folded on the Pre-Flop
+Seat 5: eHarmony47 (big blind) folded on the Pre-Flop
+
+
+Hand #2616967319 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:04:19 UTC
+New Holland 6-max Seat #2 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: GPTMS ($10.00)
+Seat 3: eHarmony47 ($11.05)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($10.00)
+Seat 6: Arturinho15 ($10.00)
+eHarmony47 posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Trombinoid folds
+Arturinho15 folds
+BPintoo96 folds
+GPTMS folds
+eHarmony47 folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 2: GPTMS (button) folded on the Pre-Flop and did not bet
+Seat 3: eHarmony47 (small blind) folded on the Pre-Flop
+Seat 4: aaabbbb (big blind) did not show and won $0.15
+Seat 5: Trombinoid folded on the Pre-Flop and did not bet
+Seat 6: Arturinho15 folded on the Pre-Flop and did not bet
+
+
+Hand #2616967441 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:04:26 UTC
+Ojai 6-max Seat #6 is the button
+Seat 1: aaabbbb ($11.05)
+Seat 2: Daemonized ($10.17)
+Seat 3: ZippyD ($12.51)
+Seat 6: BPintoo96 ($10.00)
+aaabbbb posts the small blind $0.05
+Daemonized posts the big blind $0.10
+*** HOLE CARDS ***
+ZippyD raises $0.27 to $0.27
+BPintoo96 folds
+aaabbbb folds
+Daemonized folds
+Uncalled bet ($0.17) returned to ZippyD
+ZippyD does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: aaabbbb (small blind) folded on the Pre-Flop
+Seat 2: Daemonized (big blind) folded on the Pre-Flop
+Seat 3: ZippyD did not show and won $0.25
+Seat 6: BPintoo96 (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616966895 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:04:29 UTC
+East Palo Alto 6-max Seat #5 is the button
+Seat 1: Arturinho15 ($13.67)
+Seat 2: eHarmony47 ($10.00)
+Seat 3: Trombinoid ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: Volodya777 ($9.90)
+Volodya777 posts the small blind $0.05
+Arturinho15 posts the big blind $0.10
+*** HOLE CARDS ***
+eHarmony47 folds
+Trombinoid folds
+aaabbbb raises $0.20 to $0.20
+BPintoo96 folds
+Volodya777 folds
+Arturinho15 calls $0.10
+*** FLOP *** [2d 4d Qd]
+Main pot $0.43 | Rake $0.02
+Arturinho15 checks
+aaabbbb bets $0.14
+Arturinho15 raises $0.73 to $0.73
+aaabbbb calls $0.59
+*** TURN *** [2d 4d Qd] [Ac]
+Main pot $1.82 | Rake $0.09
+Arturinho15 bets $1.20
+aaabbbb folds
+Uncalled bet ($1.20) returned to Arturinho15
+Arturinho15 does not show
+*** SUMMARY ***
+Total pot $1.82 | Rake $0.09
+Seat 1: Arturinho15 (big blind) did not show and won $1.82
+Seat 2: eHarmony47 folded on the Pre-Flop and did not bet
+Seat 3: Trombinoid folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb folded on the Turn
+Seat 5: BPintoo96 (button) folded on the Pre-Flop and did not bet
+Seat 6: Volodya777 (small blind) folded on the Pre-Flop
+
+
+Hand #2616967526 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:04:35 UTC
+Lemon Grove 6-max Seat #4 is the button
+Seat 1: Bizzlist ($9.00)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Jetfire ($10.00)
+Seat 5: eHarmony47 ($10.00)
+eHarmony47 posts the small blind $0.05
+Bizzlist posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Suwayyah folds
+Jetfire folds
+eHarmony47 folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Bizzlist (big blind) did not show and won $0.15
+Seat 2: aaabbbb folded on the Pre-Flop and did not bet
+Seat 3: Suwayyah folded on the Pre-Flop and did not bet
+Seat 4: Jetfire (button) folded on the Pre-Flop and did not bet
+Seat 5: eHarmony47 (small blind) folded on the Pre-Flop
+
+
+Hand #2616967198 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:04:36 UTC
+Washington 6-max Seat #6 is the button
+Seat 1: mnolan334 ($11.79)
+Seat 2: Trombinoid ($10.00)
+Seat 3: aamunraa ($10.00)
+Seat 4: BigJimandtheTwins ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: adogmorg777 ($5.49)
+mnolan334 posts the small blind $0.05
+Trombinoid posts the big blind $0.10
+*** HOLE CARDS ***
+aamunraa folds
+BigJimandtheTwins folds
+BPintoo96 folds
+adogmorg777 raises $0.20 to $0.20
+mnolan334 folds
+Trombinoid calls $0.10
+*** FLOP *** [Jc 6d Ac]
+Main pot $0.43 | Rake $0.02
+Trombinoid checks
+adogmorg777 checks
+*** TURN *** [Jc 6d Ac] [Qs]
+Main pot $0.43 | Rake $0.02
+Trombinoid bets $0.22
+adogmorg777 folds
+Uncalled bet ($0.22) returned to Trombinoid
+Trombinoid does not show
+*** SUMMARY ***
+Total pot $0.43 | Rake $0.02
+Seat 1: mnolan334 (small blind) folded on the Pre-Flop
+Seat 2: Trombinoid (big blind) did not show and won $0.43
+Seat 3: aamunraa folded on the Pre-Flop and did not bet
+Seat 4: BigJimandtheTwins folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 6: adogmorg777 (button) folded on the Turn
+
+
+Hand #2616967705 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:04:39 UTC
+Ojai 6-max Seat #1 is the button
+Seat 1: aaabbbb ($10.00)
+Seat 2: Daemonized ($10.07)
+Seat 3: ZippyD ($12.66)
+Seat 6: BPintoo96 ($10.00)
+Daemonized posts the small blind $0.05
+ZippyD posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+aaabbbb folds
+Daemonized folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 2: Daemonized (small blind) folded on the Pre-Flop
+Seat 3: ZippyD (big blind) did not show and won $0.15
+Seat 6: BPintoo96 folded on the Pre-Flop and did not bet
+
+
+Hand #2616967253 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:04:42 UTC
+Huron 6-max Seat #4 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Emsand1 ($4.87)
+Seat 4: PcklFngrs ($10.00)
+Seat 5: BPintoo96 ($12.55)
+Seat 6: forthawk ($14.90)
+BPintoo96 posts the small blind $0.05
+forthawk posts the big blind $0.10
+*** HOLE CARDS ***
+Arturinho15 folds
+aaabbbb folds
+Emsand1 raises $0.20 to $0.20
+PcklFngrs folds
+BPintoo96 folds
+forthawk calls $0.10
+*** FLOP *** [3d Th 7s]
+Main pot $0.43 | Rake $0.02
+forthawk checks
+Emsand1 bets $0.20
+forthawk calls $0.20
+*** TURN *** [3d Th 7s] [9s]
+Main pot $0.81 | Rake $0.04
+forthawk checks
+Emsand1 bets $0.20
+forthawk calls $0.20
+*** RIVER *** [3d Th 7s 9s] [6s]
+Main pot $1.19 | Rake $0.06
+forthawk checks
+Emsand1 checks
+*** SHOW DOWN ***
+Main pot $1.19 | Rake $0.06
+forthawk shows [7c Qc]
+forthawk collected $1.19 from main pot
+*** SUMMARY ***
+Total pot $1.19 | Rake $0.06
+Seat 1: Arturinho15 folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb folded on the Pre-Flop and did not bet
+Seat 3: Emsand1 did not show and lost
+Seat 4: PcklFngrs (button) folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 6: forthawk (big blind) showed [7c Qc] and won $1.19 with OnePair [7s 7c Qc Th 9s]
+
+
+Hand #2616967386 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:04:44 UTC
+Raceland 6-max Seat #4 is the button
+Seat 1: Suwayyah ($10.00)
+Seat 2: BPintoo96 ($10.00)
+Seat 3: Jetfire ($10.00)
+Seat 4: aaabbbb ($18.36)
+Seat 5: Trombinoid ($19.93)
+Seat 6: eHarmony47 ($10.00)
+Trombinoid posts the small blind $0.05
+eHarmony47 posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+Jetfire folds
+aaabbbb raises $0.20 to $0.20
+Trombinoid folds
+eHarmony47 calls $0.10
+*** FLOP *** [Kd Ah Qh]
+Main pot $0.43 | Rake $0.02
+eHarmony47 checks
+aaabbbb bets $0.25
+eHarmony47 folds
+Uncalled bet ($0.25) returned to aaabbbb
+aaabbbb does not show
+*** SUMMARY ***
+Total pot $0.43 | Rake $0.02
+Seat 1: Suwayyah and did not bet
+Seat 2: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 3: Jetfire folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb (button) did not show and won $0.43
+Seat 5: Trombinoid (small blind) folded on the Pre-Flop
+Seat 6: eHarmony47 (big blind) folded on the Flop
+
+
+Hand #2616967717 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:04:47 UTC
+East Palo Alto 6-max Seat #6 is the button
+Seat 1: Arturinho15 ($14.56)
+Seat 2: eHarmony47 ($10.00)
+Seat 3: Trombinoid ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: BPintoo96 ($14.57)
+Seat 6: Volodya777 ($10.00)
+Arturinho15 posts the small blind $0.05
+eHarmony47 posts the big blind $0.10
+*** HOLE CARDS ***
+Trombinoid folds
+aaabbbb folds
+BPintoo96 raises $0.25 to $0.25
+Volodya777 folds
+Arturinho15 folds
+eHarmony47 folds
+Uncalled bet ($0.15) returned to BPintoo96
+BPintoo96 does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Arturinho15 (small blind) folded on the Pre-Flop
+Seat 2: eHarmony47 (big blind) folded on the Pre-Flop
+Seat 3: Trombinoid folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 did not show and won $0.25
+Seat 6: Volodya777 (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616967374 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:04:48 UTC
+Merino 6-max Seat #2 is the button
+Seat 1: BPintoo96 ($15.08)
+Seat 2: Jetfire ($10.00)
+Seat 4: Suwayyah ($10.00)
+Seat 5: aaabbbb ($11.79)
+Seat 6: Luckyshot7 ($10.00)
+Suwayyah posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Luckyshot7 folds
+BPintoo96 raises $0.25 to $0.25
+Jetfire raises $0.75 to $0.75
+Suwayyah folds
+aaabbbb folds
+BPintoo96 folds
+Uncalled bet ($0.50) returned to Jetfire
+Jetfire does not show
+*** SUMMARY ***
+Total pot $0.65 | Rake $0.00
+Seat 1: BPintoo96 folded on the Pre-Flop
+Seat 2: Jetfire (button) did not show and won $0.65
+Seat 4: Suwayyah (small blind) folded on the Pre-Flop
+Seat 5: aaabbbb (big blind) folded on the Pre-Flop
+Seat 6: Luckyshot7 folded on the Pre-Flop and did not bet
+
+
+Hand #2616967936 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:04:59 UTC
+East Palo Alto 6-max Seat #1 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: eHarmony47 ($10.00)
+Seat 3: Trombinoid ($14.02)
+Seat 4: aaabbbb ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: Volodya777 ($10.00)
+eHarmony47 posts the small blind $0.05
+Trombinoid posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+BPintoo96 folds
+Volodya777 folds
+Arturinho15 folds
+eHarmony47 folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Arturinho15 (button) folded on the Pre-Flop and did not bet
+Seat 2: eHarmony47 (small blind) folded on the Pre-Flop
+Seat 3: Trombinoid (big blind) did not show and won $0.15
+Seat 4: aaabbbb folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 6: Volodya777 folded on the Pre-Flop and did not bet
+
+
+Hand #2616967916 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:05:00 UTC
+Huron 6-max Seat #5 is the button
+Seat 1: Arturinho15 ($10.54)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Emsand1 ($10.00)
+Seat 4: PcklFngrs ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: forthawk ($15.49)
+forthawk posts the small blind $0.05
+Arturinho15 posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Emsand1 folds
+PcklFngrs folds
+BPintoo96 folds
+forthawk folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Arturinho15 (big blind) did not show and won $0.15
+Seat 2: aaabbbb folded on the Pre-Flop and did not bet
+Seat 3: Emsand1 folded on the Pre-Flop and did not bet
+Seat 4: PcklFngrs folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 (button) folded on the Pre-Flop and did not bet
+Seat 6: forthawk (small blind) folded on the Pre-Flop
+
+
+Hand #2616967094 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:05:08 UTC
+Goreville 9-max Seat #8 is the button
+Seat 1: DellyKing95 ($9.80)
+Seat 3: YoungPineapple ($4.32)
+Seat 4: HenryGuest ($10.00)
+Seat 5: Suwayyah ($10.00)
+Seat 8: Trombinoid ($10.00)
+Seat 9: eHarmony47 ($12.76)
+eHarmony47 posts the small blind $0.05
+DellyKing95 posts the big blind $0.10
+*** HOLE CARDS ***
+YoungPineapple calls $0.10
+HenryGuest folds
+Trombinoid folds
+eHarmony47 folds
+DellyKing95 checks
+*** FLOP *** [5c 4h 2c]
+Main pot $0.24 | Rake $0.01
+DellyKing95 checks
+YoungPineapple checks
+*** TURN *** [5c 4h 2c] [Kd]
+Main pot $0.24 | Rake $0.01
+DellyKing95 bets $0.18
+YoungPineapple folds
+Uncalled bet ($0.18) returned to DellyKing95
+DellyKing95 does not show
+*** SUMMARY ***
+Total pot $0.24 | Rake $0.01
+Seat 1: DellyKing95 (big blind) did not show and won $0.24
+Seat 3: YoungPineapple folded on the Turn
+Seat 4: HenryGuest folded on the Pre-Flop and did not bet
+Seat 5: Suwayyah and did not bet
+Seat 8: Trombinoid (button) folded on the Pre-Flop and did not bet
+Seat 9: eHarmony47 (small blind) folded on the Pre-Flop
+
+
+Hand #2616967977 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:05:10 UTC
+Merino 6-max Seat #4 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: Jetfire ($10.00)
+Seat 4: Suwayyah ($10.00)
+Seat 5: aaabbbb ($11.69)
+Seat 6: Luckyshot7 ($4.14)
+aaabbbb posts the small blind $0.05
+Luckyshot7 posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+Jetfire folds
+Suwayyah raises $0.25 to $0.25
+aaabbbb folds
+Luckyshot7 folds
+Uncalled bet ($0.15) returned to Suwayyah
+Suwayyah does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 2: Jetfire folded on the Pre-Flop and did not bet
+Seat 4: Suwayyah (button) did not show and won $0.25
+Seat 5: aaabbbb (small blind) folded on the Pre-Flop
+Seat 6: Luckyshot7 (big blind) folded on the Pre-Flop
+
+
+Hand #2616967644 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:05:12 UTC
+New Holland 6-max Seat #3 is the button
+Seat 1: BPintoo96 ($10.48)
+Seat 2: GPTMS ($10.00)
+Seat 3: eHarmony47 ($10.00)
+Seat 4: aaabbbb ($10.05)
+Seat 5: Trombinoid ($14.21)
+Seat 6: Arturinho15 ($10.00)
+aaabbbb posts the small blind $0.05
+Trombinoid posts the big blind $0.10
+*** HOLE CARDS ***
+Arturinho15 folds
+BPintoo96 raises $0.25 to $0.25
+GPTMS folds
+eHarmony47 folds
+aaabbbb folds
+Trombinoid calls $0.15
+*** FLOP *** [Jd 8s 7c]
+Main pot $0.53 | Rake $0.02
+Trombinoid checks
+BPintoo96 bets $0.16
+Trombinoid folds
+Uncalled bet ($0.16) returned to BPintoo96
+BPintoo96 does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Seat 1: BPintoo96 did not show and won $0.53
+Seat 2: GPTMS folded on the Pre-Flop and did not bet
+Seat 3: eHarmony47 (button) folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb (small blind) folded on the Pre-Flop
+Seat 5: Trombinoid (big blind) folded on the Flop
+Seat 6: Arturinho15 folded on the Pre-Flop and did not bet
+
+
+Hand #2616967905 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:05:12 UTC
+Raceland 6-max Seat #5 is the button
+Seat 1: Suwayyah ($10.00)
+Seat 2: BPintoo96 ($10.00)
+Seat 3: Jetfire ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($10.00)
+Seat 6: eHarmony47 ($10.00)
+eHarmony47 posts the small blind $0.05
+Suwayyah posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+Jetfire folds
+aaabbbb folds
+Trombinoid folds
+eHarmony47 folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Suwayyah (big blind) did not show and won $0.15
+Seat 2: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 3: Jetfire folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb folded on the Pre-Flop and did not bet
+Seat 5: Trombinoid (button) folded on the Pre-Flop and did not bet
+Seat 6: eHarmony47 (small blind) folded on the Pre-Flop
+
+
+Hand #2616967863 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:05:16 UTC
+Ojai 6-max Seat #2 is the button
+Seat 1: aaabbbb ($11.00)
+Seat 2: Daemonized ($10.02)
+Seat 3: ZippyD ($12.71)
+Seat 6: BPintoo96 ($10.00)
+ZippyD posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb raises $0.20 to $0.20
+Daemonized raises $0.30 to $0.30
+ZippyD folds
+BPintoo96 folds
+aaabbbb calls $0.10
+*** FLOP *** [4h Jc 6c]
+Main pot $0.72 | Rake $0.03
+aaabbbb checks
+Daemonized bets $0.37
+aaabbbb raises $1.20 to $1.20
+Daemonized folds
+Uncalled bet ($0.83) returned to aaabbbb
+aaabbbb does not show
+*** SUMMARY ***
+Total pot $1.42 | Rake $0.07
+Seat 1: aaabbbb did not show and won $1.42
+Seat 2: Daemonized (button) folded on the Flop
+Seat 3: ZippyD (small blind) folded on the Pre-Flop
+Seat 6: BPintoo96 (big blind) folded on the Pre-Flop
+
+
+Hand #2616967807 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:05:16 UTC
+Lemon Grove 6-max Seat #5 is the button
+Seat 1: Bizzlist ($9.05)
+Seat 2: aaabbbb ($11.41)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Jetfire ($10.00)
+Seat 5: eHarmony47 ($10.00)
+Bizzlist posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Suwayyah folds
+Jetfire folds
+eHarmony47 folds
+Bizzlist raises $0.20 to $0.25
+aaabbbb calls $0.15
+*** FLOP *** [5s Ac 5c]
+Main pot $0.48 | Rake $0.02
+Bizzlist checks
+aaabbbb checks
+*** TURN *** [5s Ac 5c] [6h]
+Main pot $0.48 | Rake $0.02
+Bizzlist bets $0.30
+aaabbbb folds
+Uncalled bet ($0.30) returned to Bizzlist
+Bizzlist does not show
+*** SUMMARY ***
+Total pot $0.48 | Rake $0.02
+Seat 1: Bizzlist (small blind) did not show and won $0.48
+Seat 2: aaabbbb (big blind) folded on the Turn
+Seat 3: Suwayyah folded on the Pre-Flop and did not bet
+Seat 4: Jetfire folded on the Pre-Flop and did not bet
+Seat 5: eHarmony47 (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616968101 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:05:18 UTC
+Huron 6-max Seat #6 is the button
+Seat 1: Arturinho15 ($10.59)
+Seat 2: aaabbbb ($10.54)
+Seat 3: Emsand1 ($4.27)
+Seat 4: PcklFngrs ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: forthawk ($10.00)
+Arturinho15 posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Emsand1 raises $0.20 to $0.20
+PcklFngrs folds
+BPintoo96 folds
+forthawk folds
+Arturinho15 folds
+aaabbbb folds
+Uncalled bet ($0.10) returned to Emsand1
+Emsand1 does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Arturinho15 (small blind) folded on the Pre-Flop
+Seat 2: aaabbbb (big blind) folded on the Pre-Flop
+Seat 3: Emsand1 did not show and won $0.25
+Seat 4: PcklFngrs folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 6: forthawk (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616968247 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:05:30 UTC
+Merino 6-max Seat #5 is the button
+Seat 1: BPintoo96 ($14.83)
+Seat 2: Jetfire ($10.00)
+Seat 4: Suwayyah ($10.00)
+Seat 5: aaabbbb ($10.00)
+Seat 6: Luckyshot7 ($4.04)
+Luckyshot7 posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+Jetfire folds
+Suwayyah folds
+aaabbbb folds
+Luckyshot7 folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: BPintoo96 (big blind) did not show and won $0.15
+Seat 2: Jetfire folded on the Pre-Flop and did not bet
+Seat 4: Suwayyah folded on the Pre-Flop and did not bet
+Seat 5: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 6: Luckyshot7 (small blind) folded on the Pre-Flop
+
+
+Hand #2616968303 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:05:31 UTC
+Ojai 6-max Seat #3 is the button
+Seat 1: aaabbbb ($11.75)
+Seat 2: Daemonized ($9.35)
+Seat 6: BPintoo96 ($10.00)
+BPintoo96 posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Daemonized raises $0.20 to $0.20
+BPintoo96 folds
+aaabbbb folds
+Uncalled bet ($0.10) returned to Daemonized
+Daemonized does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: aaabbbb (big blind) folded on the Pre-Flop
+Seat 2: Daemonized did not show and won $0.25
+Seat 6: BPintoo96 (small blind) folded on the Pre-Flop
+
+
+Hand #2616968266 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:05:37 UTC
+Raceland 6-max Seat #6 is the button
+Seat 1: Suwayyah ($10.05)
+Seat 2: BPintoo96 ($12.57)
+Seat 3: Jetfire ($10.00)
+Seat 4: aaabbbb ($18.59)
+Seat 5: Trombinoid ($10.00)
+Seat 6: eHarmony47 ($10.00)
+Suwayyah posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+Jetfire folds
+aaabbbb raises $0.20 to $0.20
+Trombinoid folds
+eHarmony47 folds
+Suwayyah folds
+BPintoo96 folds
+Uncalled bet ($0.10) returned to aaabbbb
+aaabbbb does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Suwayyah (small blind) folded on the Pre-Flop
+Seat 2: BPintoo96 (big blind) folded on the Pre-Flop
+Seat 3: Jetfire folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb did not show and won $0.25
+Seat 5: Trombinoid folded on the Pre-Flop and did not bet
+Seat 6: eHarmony47 (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616968342 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:05:40 UTC
+Huron 6-max Seat #1 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: aaabbbb ($10.44)
+Seat 3: Emsand1 ($4.42)
+Seat 4: PcklFngrs ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: forthawk ($10.00)
+aaabbbb posts the small blind $0.05
+Emsand1 posts the big blind $0.10
+*** HOLE CARDS ***
+PcklFngrs folds
+BPintoo96 folds
+forthawk folds
+Arturinho15 folds
+aaabbbb folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Arturinho15 (button) folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb (small blind) folded on the Pre-Flop
+Seat 3: Emsand1 (big blind) did not show and won $0.15
+Seat 4: PcklFngrs folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 6: forthawk folded on the Pre-Flop and did not bet
+
+
+Hand #2616968481 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:05:46 UTC
+Merino 6-max Seat #6 is the button
+Seat 1: BPintoo96 ($14.88)
+Seat 2: Jetfire ($10.40)
+Seat 4: Suwayyah ($10.00)
+Seat 5: aaabbbb ($10.00)
+Seat 6: Luckyshot7 ($10.00)
+BPintoo96 posts the small blind $0.05
+Jetfire posts the big blind $0.10
+*** HOLE CARDS ***
+Suwayyah folds
+aaabbbb folds
+Luckyshot7 folds
+BPintoo96 folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 2: Jetfire (big blind) did not show and won $0.15
+Seat 4: Suwayyah folded on the Pre-Flop and did not bet
+Seat 5: aaabbbb folded on the Pre-Flop and did not bet
+Seat 6: Luckyshot7 (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616967817 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:05:47 UTC
+Washington 6-max Seat #1 is the button
+Seat 1: mnolan334 ($11.74)
+Seat 2: Trombinoid ($10.23)
+Seat 3: aamunraa ($10.37)
+Seat 4: BigJimandtheTwins ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: adogmorg777 ($5.29)
+Trombinoid posts the small blind $0.05
+aamunraa posts the big blind $0.10
+*** HOLE CARDS ***
+BigJimandtheTwins folds
+BPintoo96 folds
+adogmorg777 raises $0.30 to $0.30
+mnolan334 calls $0.30
+Trombinoid folds
+aamunraa calls $0.20
+*** FLOP *** [7h 7d Kh]
+Main pot $0.91 | Rake $0.04
+aamunraa checks
+adogmorg777 checks
+mnolan334 checks
+*** TURN *** [7h 7d Kh] [2s]
+Main pot $0.91 | Rake $0.04
+aamunraa checks
+adogmorg777 checks
+mnolan334 bets $0.47
+aamunraa folds
+adogmorg777 folds
+Uncalled bet ($0.47) returned to mnolan334
+mnolan334 does not show
+*** SUMMARY ***
+Total pot $0.91 | Rake $0.04
+Seat 1: mnolan334 (button) did not show and won $0.91
+Seat 2: Trombinoid (small blind) folded on the Pre-Flop
+Seat 3: aamunraa (big blind) folded on the Turn
+Seat 4: BigJimandtheTwins folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 6: adogmorg777 folded on the Turn
+
+
+Hand #2616968507 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:05:49 UTC
+Ojai 6-max Seat #6 is the button
+Seat 1: aaabbbb ($11.65)
+Seat 2: Daemonized ($9.50)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Pater717 ($10.00)
+Seat 5: Jetfire ($10.00)
+Seat 6: BPintoo96 ($10.00)
+aaabbbb posts the small blind $0.05
+Daemonized posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+aaabbbb folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: aaabbbb (small blind) folded on the Pre-Flop
+Seat 2: Daemonized (big blind) did not show and won $0.15
+Seat 3: Suwayyah and did not bet
+Seat 4: Pater717 and did not bet
+Seat 5: Jetfire and did not bet
+Seat 6: BPintoo96 (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616968185 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:06:08 UTC
+Goreville 9-max Seat #9 is the button
+Seat 1: DellyKing95 ($9.94)
+Seat 3: YoungPineapple ($4.22)
+Seat 4: HenryGuest ($10.00)
+Seat 5: Suwayyah ($10.00)
+Seat 6: lagger56 ($10.00)
+Seat 8: Trombinoid ($10.00)
+Seat 9: eHarmony47 ($12.71)
+DellyKing95 posts the small blind $0.05
+YoungPineapple posts the big blind $0.10
+*** HOLE CARDS ***
+HenryGuest folds
+Trombinoid folds
+eHarmony47 raises $0.25 to $0.25
+DellyKing95 folds
+YoungPineapple calls $0.15
+*** FLOP *** [Ad Tc 6d]
+Main pot $0.53 | Rake $0.02
+YoungPineapple checks
+eHarmony47 checks
+*** TURN *** [Ad Tc 6d] [Kd]
+Main pot $0.53 | Rake $0.02
+YoungPineapple bets $0.27
+eHarmony47 folds
+Uncalled bet ($0.27) returned to YoungPineapple
+YoungPineapple does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Seat 1: DellyKing95 (small blind) folded on the Pre-Flop
+Seat 3: YoungPineapple (big blind) did not show and won $0.53
+Seat 4: HenryGuest folded on the Pre-Flop and did not bet
+Seat 5: Suwayyah and did not bet
+Seat 6: lagger56 and did not bet
+Seat 8: Trombinoid folded on the Pre-Flop and did not bet
+Seat 9: eHarmony47 (button) folded on the Turn
+
+
+Hand #2616968239 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:06:12 UTC
+New Holland 6-max Seat #4 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: GPTMS ($10.00)
+Seat 3: eHarmony47 ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($13.96)
+Seat 6: Arturinho15 ($10.95)
+Trombinoid posts the small blind $0.05
+Arturinho15 posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+GPTMS folds
+eHarmony47 folds
+aaabbbb folds
+Trombinoid raises $0.25 to $0.30
+Arturinho15 raises $0.80 to $0.90
+Trombinoid folds
+Uncalled bet ($0.60) returned to Arturinho15
+Arturinho15 does not show
+*** SUMMARY ***
+Total pot $0.60 | Rake $0.00
+Seat 1: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 2: GPTMS folded on the Pre-Flop and did not bet
+Seat 3: eHarmony47 folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 5: Trombinoid (small blind) folded on the Pre-Flop
+Seat 6: Arturinho15 (big blind) did not show and won $0.60
+
+
+Hand #2616968626 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:06:12 UTC
+Huron 6-max Seat #2 is the button
+Seat 1: Arturinho15 ($10.54)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Emsand1 ($4.47)
+Seat 4: PcklFngrs ($10.00)
+Seat 5: BPintoo96 ($12.50)
+Seat 6: forthawk ($10.00)
+Emsand1 posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+forthawk folds
+Arturinho15 raises $0.25 to $0.25
+aaabbbb folds
+Emsand1 folds
+BPintoo96 folds
+Uncalled bet ($0.15) returned to Arturinho15
+Arturinho15 does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Arturinho15 did not show and won $0.25
+Seat 2: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 3: Emsand1 (small blind) folded on the Pre-Flop
+Seat 4: PcklFngrs and did not bet
+Seat 5: BPintoo96 (big blind) folded on the Pre-Flop
+Seat 6: forthawk folded on the Pre-Flop and did not bet
+
+
+Hand #2616968707 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:06:15 UTC
+Merino 6-max Seat #1 is the button
+Seat 1: BPintoo96 ($14.83)
+Seat 2: Jetfire ($10.45)
+Seat 4: Suwayyah ($10.15)
+Seat 5: aaabbbb ($10.00)
+Seat 6: Luckyshot7 ($10.00)
+Jetfire posts the small blind $0.05
+Suwayyah posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Luckyshot7 folds
+BPintoo96 raises $0.25 to $0.25
+Jetfire folds
+Suwayyah folds
+Uncalled bet ($0.15) returned to BPintoo96
+BPintoo96 does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: BPintoo96 (button) did not show and won $0.25
+Seat 2: Jetfire (small blind) folded on the Pre-Flop
+Seat 4: Suwayyah (big blind) folded on the Pre-Flop
+Seat 5: aaabbbb folded on the Pre-Flop and did not bet
+Seat 6: Luckyshot7 folded on the Pre-Flop and did not bet
+
+
+Hand #2616968326 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:06:15 UTC
+Lemon Grove 6-max Seat #1 is the button
+Seat 1: Bizzlist ($10.00)
+Seat 2: aaabbbb ($11.16)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Jetfire ($10.00)
+Seat 5: eHarmony47 ($10.00)
+aaabbbb posts the small blind $0.05
+Suwayyah posts the big blind $0.10
+*** HOLE CARDS ***
+Jetfire folds
+eHarmony47 raises $0.25 to $0.25
+Bizzlist folds
+aaabbbb folds
+Suwayyah calls $0.15
+*** FLOP *** [Js 7s Ts]
+Main pot $0.53 | Rake $0.02
+Suwayyah bets $0.39
+eHarmony47 folds
+Uncalled bet ($0.39) returned to Suwayyah
+Suwayyah does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Seat 1: Bizzlist (button) folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb (small blind) folded on the Pre-Flop
+Seat 3: Suwayyah (big blind) did not show and won $0.53
+Seat 4: Jetfire folded on the Pre-Flop and did not bet
+Seat 5: eHarmony47 folded on the Flop
+
+
+Hand #2616968549 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:06:21 UTC
+Raceland 6-max Seat #1 is the button
+Seat 1: Suwayyah ($10.00)
+Seat 2: BPintoo96 ($12.47)
+Seat 3: Jetfire ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($10.00)
+Seat 6: eHarmony47 ($10.00)
+BPintoo96 posts the small blind $0.05
+Jetfire posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Trombinoid folds
+eHarmony47 raises $0.25 to $0.25
+Suwayyah folds
+BPintoo96 folds
+Jetfire calls $0.15
+*** FLOP *** [3d Js 3s]
+Main pot $0.53 | Rake $0.02
+Jetfire checks
+eHarmony47 bets $0.34
+Jetfire folds
+Uncalled bet ($0.34) returned to eHarmony47
+eHarmony47 does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Seat 1: Suwayyah (button) folded on the Pre-Flop and did not bet
+Seat 2: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 3: Jetfire (big blind) folded on the Flop
+Seat 4: aaabbbb folded on the Pre-Flop and did not bet
+Seat 5: Trombinoid folded on the Pre-Flop and did not bet
+Seat 6: eHarmony47 did not show and won $0.53
+
+
+Hand #2616968752 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:06:25 UTC
+Ojai 6-max Seat #1 is the button
+Seat 1: aaabbbb ($11.60)
+Seat 2: Daemonized ($9.55)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Pater717 ($10.00)
+Seat 5: Jetfire ($10.00)
+Seat 6: BPintoo96 ($10.00)
+Daemonized posts the small blind $0.05
+Suwayyah posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+aaabbbb raises $0.20 to $0.20
+Daemonized folds
+Suwayyah calls $0.10
+*** FLOP *** [2h 8s Jc]
+Main pot $0.43 | Rake $0.02
+Suwayyah checks
+aaabbbb bets $0.14
+Suwayyah folds
+Uncalled bet ($0.14) returned to aaabbbb
+aaabbbb does not show
+*** SUMMARY ***
+Total pot $0.43 | Rake $0.02
+Seat 1: aaabbbb (button) did not show and won $0.43
+Seat 2: Daemonized (small blind) folded on the Pre-Flop
+Seat 3: Suwayyah (big blind) folded on the Flop
+Seat 4: Pater717 and did not bet
+Seat 5: Jetfire and did not bet
+Seat 6: BPintoo96 folded on the Pre-Flop and did not bet
+
+
+Hand #2616969059 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:06:35 UTC
+Merino 6-max Seat #2 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: Jetfire ($10.40)
+Seat 4: Suwayyah ($10.05)
+Seat 5: aaabbbb ($11.64)
+Seat 6: Luckyshot7 ($10.00)
+Suwayyah posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Luckyshot7 folds
+BPintoo96 folds
+Jetfire raises $0.23 to $0.23
+Suwayyah folds
+aaabbbb folds
+Uncalled bet ($0.13) returned to Jetfire
+Jetfire does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 2: Jetfire (button) did not show and won $0.25
+Seat 4: Suwayyah (small blind) folded on the Pre-Flop
+Seat 5: aaabbbb (big blind) folded on the Pre-Flop
+Seat 6: Luckyshot7 folded on the Pre-Flop and did not bet
+
+
+Hand #2616968111 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:06:45 UTC
+East Palo Alto 6-max Seat #2 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: eHarmony47 ($10.00)
+Seat 3: Trombinoid ($14.07)
+Seat 4: aaabbbb ($10.00)
+Seat 5: BPintoo96 ($14.72)
+Seat 6: Volodya777 ($10.00)
+Trombinoid posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 raises $0.25 to $0.25
+Volodya777 folds
+Arturinho15 folds
+eHarmony47 folds
+Trombinoid raises $1.15 to $1.20
+aaabbbb folds
+BPintoo96 calls $0.95
+*** FLOP *** [4s Jd 4h]
+Main pot $2.38 | Rake $0.12
+Trombinoid bets $0.62
+BPintoo96 calls $0.62
+*** TURN *** [4s Jd 4h] [3h]
+Main pot $3.56 | Rake $0.18
+Trombinoid bets $0.93
+BPintoo96 calls $0.93
+*** RIVER *** [4s Jd 4h 3h] [6s]
+Main pot $5.32 | Rake $0.28
+Trombinoid checks
+BPintoo96 bets $3.94
+Trombinoid folds
+Uncalled bet ($3.94) returned to BPintoo96
+BPintoo96 does not show
+*** SUMMARY ***
+Total pot $5.32 | Rake $0.28
+Seat 1: Arturinho15 folded on the Pre-Flop and did not bet
+Seat 2: eHarmony47 (button) folded on the Pre-Flop and did not bet
+Seat 3: Trombinoid (small blind) folded on the River
+Seat 4: aaabbbb (big blind) folded on the Pre-Flop
+Seat 5: BPintoo96 did not show and won $5.32
+Seat 6: Volodya777 folded on the Pre-Flop and did not bet
+
+
+Hand #2616969138 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:06:48 UTC
+Raceland 6-max Seat #2 is the button
+Seat 1: Suwayyah ($10.00)
+Seat 2: BPintoo96 ($10.00)
+Seat 3: Jetfire ($10.00)
+Seat 4: aaabbbb ($18.74)
+Seat 5: Trombinoid ($10.00)
+Seat 6: eHarmony47 ($10.00)
+Jetfire posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Trombinoid folds
+eHarmony47 folds
+Suwayyah raises $0.25 to $0.25
+BPintoo96 folds
+Jetfire folds
+aaabbbb folds
+Uncalled bet ($0.15) returned to Suwayyah
+Suwayyah does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Suwayyah did not show and won $0.25
+Seat 2: BPintoo96 (button) folded on the Pre-Flop and did not bet
+Seat 3: Jetfire (small blind) folded on the Pre-Flop
+Seat 4: aaabbbb (big blind) folded on the Pre-Flop
+Seat 5: Trombinoid folded on the Pre-Flop and did not bet
+Seat 6: eHarmony47 folded on the Pre-Flop and did not bet
+
+
+Hand #2616969029 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:06:50 UTC
+New Holland 6-max Seat #5 is the button
+Seat 1: BPintoo96 ($10.76)
+Seat 2: GPTMS ($10.00)
+Seat 3: eHarmony47 ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($10.00)
+Seat 6: Arturinho15 ($11.25)
+Arturinho15 posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+GPTMS raises $0.22 to $0.22
+eHarmony47 folds
+aaabbbb folds
+Trombinoid folds
+Arturinho15 folds
+BPintoo96 folds
+Uncalled bet ($0.12) returned to GPTMS
+GPTMS does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: BPintoo96 (big blind) folded on the Pre-Flop
+Seat 2: GPTMS did not show and won $0.25
+Seat 3: eHarmony47 folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb folded on the Pre-Flop and did not bet
+Seat 5: Trombinoid (button) folded on the Pre-Flop and did not bet
+Seat 6: Arturinho15 (small blind) folded on the Pre-Flop
+
+
+Hand #2616969330 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:06:52 UTC
+Merino 6-max Seat #4 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: Jetfire ($10.00)
+Seat 3: UsedParts ($10.00)
+Seat 4: Suwayyah ($10.00)
+Seat 5: aaabbbb ($11.54)
+Seat 6: Luckyshot7 ($3.99)
+aaabbbb posts the small blind $0.05
+Luckyshot7 posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+Jetfire folds
+Suwayyah raises $0.25 to $0.25
+aaabbbb folds
+Luckyshot7 folds
+Uncalled bet ($0.15) returned to Suwayyah
+Suwayyah does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 2: Jetfire folded on the Pre-Flop and did not bet
+Seat 3: UsedParts and did not bet
+Seat 4: Suwayyah (button) did not show and won $0.25
+Seat 5: aaabbbb (small blind) folded on the Pre-Flop
+Seat 6: Luckyshot7 (big blind) folded on the Pre-Flop
+
+
+Hand #2616969092 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:06:53 UTC
+Lemon Grove 6-max Seat #2 is the button
+Seat 1: Bizzlist ($10.00)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Suwayyah ($10.28)
+Seat 4: Jetfire ($10.15)
+Seat 5: eHarmony47 ($10.00)
+Suwayyah posts the small blind $0.05
+Jetfire posts the big blind $0.10
+*** HOLE CARDS ***
+eHarmony47 raises $0.25 to $0.25
+Bizzlist folds
+aaabbbb folds
+Suwayyah folds
+Jetfire folds
+Uncalled bet ($0.15) returned to eHarmony47
+eHarmony47 does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Bizzlist folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 3: Suwayyah (small blind) folded on the Pre-Flop
+Seat 4: Jetfire (big blind) folded on the Pre-Flop
+Seat 5: eHarmony47 did not show and won $0.25
+
+
+Hand #2616968968 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:06:53 UTC
+Goreville 9-max Seat #1 is the button
+Seat 1: DellyKing95 ($10.00)
+Seat 3: YoungPineapple ($4.50)
+Seat 4: HenryGuest ($10.00)
+Seat 5: Suwayyah ($10.00)
+Seat 6: lagger56 ($10.00)
+Seat 8: Trombinoid ($10.00)
+Seat 9: eHarmony47 ($10.00)
+YoungPineapple posts the small blind $0.05
+HenryGuest posts the big blind $0.10
+*** HOLE CARDS ***
+Trombinoid folds
+eHarmony47 folds
+DellyKing95 folds
+YoungPineapple folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: DellyKing95 (button) folded on the Pre-Flop and did not bet
+Seat 3: YoungPineapple (small blind) folded on the Pre-Flop
+Seat 4: HenryGuest (big blind) did not show and won $0.15
+Seat 5: Suwayyah and did not bet
+Seat 6: lagger56 and did not bet
+Seat 8: Trombinoid folded on the Pre-Flop and did not bet
+Seat 9: eHarmony47 folded on the Pre-Flop and did not bet
+
+
+Hand #2616968738 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:06:57 UTC
+Washington 6-max Seat #2 is the button
+Seat 1: mnolan334 ($10.00)
+Seat 2: Trombinoid ($10.18)
+Seat 5: BPintoo96 ($13.30)
+Seat 6: adogmorg777 ($4.99)
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+adogmorg777 raises $0.20 to $0.20
+mnolan334 folds
+Trombinoid raises $0.35 to $0.35
+BPintoo96 folds
+adogmorg777 raises $0.65 to $0.85
+Trombinoid calls $0.50
+*** FLOP *** [6h 5h 2s]
+Main pot $1.71 | Rake $0.09
+adogmorg777 bets $0.90
+Trombinoid folds
+Uncalled bet ($0.90) returned to adogmorg777
+adogmorg777 does not show
+*** SUMMARY ***
+Total pot $1.71 | Rake $0.09
+Seat 1: mnolan334 folded on the Pre-Flop and did not bet
+Seat 2: Trombinoid (button) folded on the Flop
+Seat 5: BPintoo96 (big blind) folded on the Pre-Flop
+Seat 6: adogmorg777 did not show and won $1.71
+
+
+Hand #2616969435 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:04 UTC
+East Palo Alto 6-max Seat #3 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: eHarmony47 ($10.00)
+Seat 3: Trombinoid ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: BPintoo96 ($17.29)
+Seat 6: Volodya777 ($10.00)
+aaabbbb posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+Volodya777 folds
+Arturinho15 folds
+eHarmony47 folds
+Trombinoid folds
+aaabbbb folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Arturinho15 folded on the Pre-Flop and did not bet
+Seat 2: eHarmony47 folded on the Pre-Flop and did not bet
+Seat 3: Trombinoid (button) folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb (small blind) folded on the Pre-Flop
+Seat 5: BPintoo96 (big blind) did not show and won $0.15
+Seat 6: Volodya777 folded on the Pre-Flop and did not bet
+
+
+Hand #2616969180 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:19 UTC
+Ojai 6-max Seat #2 is the button
+Seat 1: aaabbbb ($10.00)
+Seat 2: Daemonized ($9.50)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Pater717 ($30.62)
+Seat 5: Jetfire ($10.00)
+Seat 6: BPintoo96 ($10.00)
+Suwayyah posts the small blind $0.05
+Pater717 posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+aaabbbb folds
+Daemonized raises $0.22 to $0.22
+Suwayyah folds
+Pater717 calls $0.12
+*** FLOP *** [Th Qd 8c]
+Main pot $0.47 | Rake $0.02
+Pater717 checks
+Daemonized bets $0.24
+Pater717 calls $0.24
+*** TURN *** [Th Qd 8c] [Qs]
+Main pot $0.93 | Rake $0.04
+Pater717 checks
+Daemonized bets $0.48
+Pater717 folds
+Uncalled bet ($0.48) returned to Daemonized
+Daemonized does not show
+*** SUMMARY ***
+Total pot $0.93 | Rake $0.04
+Seat 1: aaabbbb folded on the Pre-Flop and did not bet
+Seat 2: Daemonized (button) did not show and won $0.93
+Seat 3: Suwayyah (small blind) folded on the Pre-Flop
+Seat 4: Pater717 (big blind) folded on the Turn
+Seat 5: Jetfire and did not bet
+Seat 6: BPintoo96 folded on the Pre-Flop and did not bet
+
+
+Hand #2616969543 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:22 UTC
+Lemon Grove 6-max Seat #3 is the button
+Seat 1: Bizzlist ($10.00)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Suwayyah ($10.23)
+Seat 4: Jetfire ($10.05)
+Seat 5: eHarmony47 ($10.15)
+Jetfire posts the small blind $0.05
+eHarmony47 posts the big blind $0.10
+*** HOLE CARDS ***
+Bizzlist folds
+aaabbbb folds
+Suwayyah raises $0.25 to $0.25
+Jetfire folds
+eHarmony47 folds
+Uncalled bet ($0.15) returned to Suwayyah
+Suwayyah does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Bizzlist folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb folded on the Pre-Flop and did not bet
+Seat 3: Suwayyah (button) did not show and won $0.25
+Seat 4: Jetfire (small blind) folded on the Pre-Flop
+Seat 5: eHarmony47 (big blind) folded on the Pre-Flop
+
+
+Hand #2616969587 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:22 UTC
+Merino 6-max Seat #5 is the button
+Seat 1: BPintoo96 ($14.98)
+Seat 2: Jetfire ($10.00)
+Seat 3: UsedParts ($10.00)
+Seat 4: Suwayyah ($10.00)
+Seat 5: aaabbbb ($11.49)
+Seat 6: Luckyshot7 ($3.89)
+Luckyshot7 posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+Jetfire folds
+Suwayyah folds
+aaabbbb raises $0.20 to $0.20
+Luckyshot7 folds
+BPintoo96 folds
+Uncalled bet ($0.10) returned to aaabbbb
+aaabbbb does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: BPintoo96 (big blind) folded on the Pre-Flop
+Seat 2: Jetfire folded on the Pre-Flop and did not bet
+Seat 3: UsedParts and did not bet
+Seat 4: Suwayyah folded on the Pre-Flop and did not bet
+Seat 5: aaabbbb (button) did not show and won $0.25
+Seat 6: Luckyshot7 (small blind) folded on the Pre-Flop
+
+
+Hand #2616969034 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:27 UTC
+Huron 6-max Seat #3 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: aaabbbb ($10.39)
+Seat 3: Emsand1 ($10.00)
+Seat 5: BPintoo96 ($12.40)
+Seat 6: forthawk ($15.44)
+BPintoo96 posts the small blind $0.05
+forthawk posts the big blind $0.10
+*** HOLE CARDS ***
+Arturinho15 folds
+aaabbbb raises $0.20 to $0.20
+Emsand1 folds
+BPintoo96 folds
+forthawk calls $0.10
+*** FLOP *** [8d 2c 8h]
+Main pot $0.43 | Rake $0.02
+forthawk checks
+aaabbbb bets $0.14
+forthawk calls $0.14
+*** TURN *** [8d 2c 8h] [2h]
+Main pot $0.70 | Rake $0.03
+forthawk checks
+aaabbbb bets $0.46
+forthawk calls $0.46
+*** RIVER *** [8d 2c 8h 2h] [8c]
+Main pot $1.57 | Rake $0.08
+forthawk checks
+aaabbbb bets $1.65
+forthawk folds
+Uncalled bet ($1.65) returned to aaabbbb
+aaabbbb does not show
+*** SUMMARY ***
+Total pot $1.57 | Rake $0.08
+Seat 1: Arturinho15 folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb did not show and won $1.57
+Seat 3: Emsand1 (button) folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 6: forthawk (big blind) folded on the River
+
+
+Hand #2616969690 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:29 UTC
+East Palo Alto 6-max Seat #4 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: eHarmony47 ($10.00)
+Seat 3: Trombinoid ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: BPintoo96 ($17.34)
+Seat 6: Volodya777 ($9.85)
+BPintoo96 posts the small blind $0.05
+Volodya777 posts the big blind $0.10
+*** HOLE CARDS ***
+Arturinho15 folds
+eHarmony47 folds
+Trombinoid folds
+aaabbbb folds
+BPintoo96 folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Arturinho15 folded on the Pre-Flop and did not bet
+Seat 2: eHarmony47 folded on the Pre-Flop and did not bet
+Seat 3: Trombinoid folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 6: Volodya777 (big blind) did not show and won $0.15
+
+
+Hand #2616969501 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:30 UTC
+Raceland 6-max Seat #3 is the button
+Seat 1: Suwayyah ($10.00)
+Seat 2: BPintoo96 ($10.00)
+Seat 3: Jetfire ($10.00)
+Seat 4: aaabbbb ($18.64)
+Seat 5: Trombinoid ($19.88)
+Seat 6: eHarmony47 ($10.00)
+aaabbbb posts the small blind $0.05
+Trombinoid posts the big blind $0.10
+*** HOLE CARDS ***
+eHarmony47 folds
+Suwayyah folds
+BPintoo96 folds
+Jetfire raises $0.23 to $0.23
+aaabbbb folds
+Trombinoid folds
+Uncalled bet ($0.13) returned to Jetfire
+Jetfire does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Suwayyah folded on the Pre-Flop and did not bet
+Seat 2: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 3: Jetfire (button) did not show and won $0.25
+Seat 4: aaabbbb (small blind) folded on the Pre-Flop
+Seat 5: Trombinoid (big blind) folded on the Pre-Flop
+Seat 6: eHarmony47 folded on the Pre-Flop and did not bet
+
+
+Hand #2616970003 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:40 UTC
+Huron 6-max Seat #5 is the button
+Seat 1: Arturinho15 ($10.69)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Emsand1 ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: forthawk ($14.64)
+forthawk posts the small blind $0.05
+Arturinho15 posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Emsand1 folds
+BPintoo96 folds
+forthawk folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Arturinho15 (big blind) did not show and won $0.15
+Seat 2: aaabbbb folded on the Pre-Flop and did not bet
+Seat 3: Emsand1 folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 (button) folded on the Pre-Flop and did not bet
+Seat 6: forthawk (small blind) folded on the Pre-Flop
+
+
+Hand #2616969609 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:41 UTC
+Washington 6-max Seat #3 is the button
+Seat 1: mnolan334 ($10.00)
+Seat 2: Trombinoid ($10.00)
+Seat 5: BPintoo96 ($13.20)
+Seat 6: adogmorg777 ($5.85)
+BPintoo96 posts the small blind $0.05
+adogmorg777 posts the big blind $0.10
+*** HOLE CARDS ***
+mnolan334 folds
+Trombinoid folds
+BPintoo96 raises $0.25 to $0.30
+adogmorg777 calls $0.20
+*** FLOP *** [Tc 2d 5d]
+Main pot $0.57 | Rake $0.03
+BPintoo96 bets $0.18
+adogmorg777 raises $0.66 to $0.66
+BPintoo96 folds
+Uncalled bet ($0.48) returned to adogmorg777
+adogmorg777 does not show
+*** SUMMARY ***
+Total pot $0.92 | Rake $0.04
+Seat 1: mnolan334 folded on the Pre-Flop and did not bet
+Seat 2: Trombinoid folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 (small blind) folded on the Flop
+Seat 6: adogmorg777 (big blind) did not show and won $0.92
+
+
+Hand #2616969952 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:43 UTC
+Lemon Grove 6-max Seat #4 is the button
+Seat 1: Bizzlist ($9.28)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Jetfire ($10.00)
+Seat 5: eHarmony47 ($10.05)
+eHarmony47 posts the small blind $0.05
+Bizzlist posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Suwayyah folds
+Jetfire folds
+eHarmony47 folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Bizzlist (big blind) did not show and won $0.15
+Seat 2: aaabbbb folded on the Pre-Flop and did not bet
+Seat 3: Suwayyah folded on the Pre-Flop and did not bet
+Seat 4: Jetfire (button) folded on the Pre-Flop and did not bet
+Seat 5: eHarmony47 (small blind) folded on the Pre-Flop
+
+
+Hand #2616969554 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:44 UTC
+Goreville 9-max Seat #3 is the button
+Seat 1: DellyKing95 ($10.00)
+Seat 3: YoungPineapple ($4.45)
+Seat 4: HenryGuest ($10.05)
+Seat 5: Suwayyah ($10.00)
+Seat 6: lagger56 ($10.00)
+Seat 7: Drummog ($10.00)
+Seat 8: Trombinoid ($18.34)
+Seat 9: eHarmony47 ($10.00)
+HenryGuest posts the small blind $0.05
+Suwayyah posts the big blind $0.10
+*** HOLE CARDS ***
+Trombinoid raises $0.25 to $0.25
+eHarmony47 folds
+DellyKing95 folds
+YoungPineapple calls $0.25
+HenryGuest raises $1.45 to $1.50
+Suwayyah folds
+Trombinoid folds
+YoungPineapple folds
+Uncalled bet ($1.25) returned to HenryGuest
+HenryGuest does not show
+*** SUMMARY ***
+Total pot $0.85 | Rake $0.00
+Seat 1: DellyKing95 folded on the Pre-Flop and did not bet
+Seat 3: YoungPineapple (button) folded on the Pre-Flop
+Seat 4: HenryGuest (small blind) did not show and won $0.85
+Seat 5: Suwayyah (big blind) folded on the Pre-Flop
+Seat 6: lagger56 and did not bet
+Seat 7: Drummog and did not bet
+Seat 8: Trombinoid folded on the Pre-Flop
+Seat 9: eHarmony47 folded on the Pre-Flop and did not bet
+
+
+Hand #2616969939 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:44 UTC
+Merino 6-max Seat #6 is the button
+Seat 1: BPintoo96 ($14.88)
+Seat 2: Jetfire ($10.55)
+Seat 3: UsedParts ($10.00)
+Seat 4: Suwayyah ($10.00)
+Seat 5: aaabbbb ($10.00)
+Seat 6: Luckyshot7 ($3.84)
+BPintoo96 posts the small blind $0.05
+Jetfire posts the big blind $0.10
+*** HOLE CARDS ***
+Suwayyah folds
+aaabbbb folds
+Luckyshot7 raises $0.20 to $0.20
+BPintoo96 folds
+Jetfire folds
+Uncalled bet ($0.10) returned to Luckyshot7
+Luckyshot7 does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 2: Jetfire (big blind) folded on the Pre-Flop
+Seat 3: UsedParts and did not bet
+Seat 4: Suwayyah folded on the Pre-Flop and did not bet
+Seat 5: aaabbbb folded on the Pre-Flop and did not bet
+Seat 6: Luckyshot7 (button) did not show and won $0.25
+
+
+Hand #2616969916 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:49 UTC
+Ojai 6-max Seat #3 is the button
+Seat 1: aaabbbb ($10.00)
+Seat 2: Daemonized ($10.00)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Pater717 ($30.16)
+Seat 5: Jetfire ($10.00)
+Seat 6: BPintoo96 ($10.00)
+Pater717 posts the small blind $0.05
+Jetfire posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+aaabbbb folds
+Daemonized folds
+Suwayyah folds
+Pater717 raises $0.20 to $0.25
+Jetfire folds
+Uncalled bet ($0.15) returned to Pater717
+Pater717 does not show
+*** SUMMARY ***
+Total pot $0.20 | Rake $0.00
+Seat 1: aaabbbb folded on the Pre-Flop and did not bet
+Seat 2: Daemonized folded on the Pre-Flop and did not bet
+Seat 3: Suwayyah (button) folded on the Pre-Flop and did not bet
+Seat 4: Pater717 (small blind) did not show and won $0.20
+Seat 5: Jetfire (big blind) folded on the Pre-Flop
+Seat 6: BPintoo96 folded on the Pre-Flop and did not bet
+
+
+Hand #2616970025 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:55 UTC
+East Palo Alto 6-max Seat #5 is the button
+Seat 1: Arturinho15 ($14.51)
+Seat 2: eHarmony47 ($10.00)
+Seat 3: Trombinoid ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: Volodya777 ($9.90)
+Volodya777 posts the small blind $0.05
+Arturinho15 posts the big blind $0.10
+*** HOLE CARDS ***
+eHarmony47 raises $0.25 to $0.25
+Trombinoid folds
+aaabbbb folds
+BPintoo96 folds
+Volodya777 folds
+Arturinho15 folds
+Uncalled bet ($0.15) returned to eHarmony47
+eHarmony47 does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Arturinho15 (big blind) folded on the Pre-Flop
+Seat 2: eHarmony47 did not show and won $0.25
+Seat 3: Trombinoid folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 (button) folded on the Pre-Flop and did not bet
+Seat 6: Volodya777 (small blind) folded on the Pre-Flop
+
+
+Hand #2616970159 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:59 UTC
+Huron 6-max Seat #6 is the button
+Seat 1: Arturinho15 ($10.74)
+Seat 2: aaabbbb ($11.16)
+Seat 3: Emsand1 ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: forthawk ($10.00)
+Arturinho15 posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Emsand1 folds
+BPintoo96 folds
+forthawk folds
+Arturinho15 raises $0.25 to $0.30
+aaabbbb folds
+Uncalled bet ($0.20) returned to Arturinho15
+Arturinho15 does not show
+*** SUMMARY ***
+Total pot $0.20 | Rake $0.00
+Seat 1: Arturinho15 (small blind) did not show and won $0.20
+Seat 2: aaabbbb (big blind) folded on the Pre-Flop
+Seat 3: Emsand1 folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 6: forthawk (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616970212 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:07:59 UTC
+Lemon Grove 6-max Seat #5 is the button
+Seat 1: Bizzlist ($9.33)
+Seat 2: aaabbbb ($11.11)
+Seat 3: Suwayyah ($10.38)
+Seat 4: Jetfire ($10.00)
+Seat 5: eHarmony47 ($10.00)
+Bizzlist posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Suwayyah raises $0.25 to $0.25
+Jetfire folds
+eHarmony47 folds
+Bizzlist folds
+aaabbbb folds
+Uncalled bet ($0.15) returned to Suwayyah
+Suwayyah does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Bizzlist (small blind) folded on the Pre-Flop
+Seat 2: aaabbbb (big blind) folded on the Pre-Flop
+Seat 3: Suwayyah did not show and won $0.25
+Seat 4: Jetfire folded on the Pre-Flop and did not bet
+Seat 5: eHarmony47 (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616970201 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:08:05 UTC
+Merino 6-max Seat #1 is the button
+Seat 1: BPintoo96 ($14.83)
+Seat 2: Jetfire ($10.45)
+Seat 3: UsedParts ($10.00)
+Seat 4: Suwayyah ($10.00)
+Seat 5: aaabbbb ($10.00)
+Seat 6: Luckyshot7 ($10.00)
+Jetfire posts the small blind $0.05
+UsedParts posts the big blind $0.10
+*** HOLE CARDS ***
+Suwayyah folds
+aaabbbb folds
+Luckyshot7 folds
+BPintoo96 raises $0.25 to $0.25
+Jetfire folds
+UsedParts folds
+Uncalled bet ($0.15) returned to BPintoo96
+BPintoo96 does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: BPintoo96 (button) did not show and won $0.25
+Seat 2: Jetfire (small blind) folded on the Pre-Flop
+Seat 3: UsedParts (big blind) folded on the Pre-Flop
+Seat 4: Suwayyah folded on the Pre-Flop and did not bet
+Seat 5: aaabbbb folded on the Pre-Flop and did not bet
+Seat 6: Luckyshot7 folded on the Pre-Flop and did not bet
+
+
+Hand #2616970050 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:08:07 UTC
+Raceland 6-max Seat #4 is the button
+Seat 1: Suwayyah ($10.00)
+Seat 2: BPintoo96 ($10.00)
+Seat 3: Jetfire ($10.00)
+Seat 4: aaabbbb ($18.59)
+Seat 5: Trombinoid ($19.78)
+Seat 6: eHarmony47 ($10.28)
+Trombinoid posts the small blind $0.05
+eHarmony47 posts the big blind $0.10
+*** HOLE CARDS ***
+Suwayyah folds
+BPintoo96 folds
+Jetfire folds
+aaabbbb raises $0.20 to $0.20
+Trombinoid folds
+eHarmony47 raises $0.98 to $1.08
+aaabbbb folds
+Uncalled bet ($0.88) returned to eHarmony47
+eHarmony47 does not show
+*** SUMMARY ***
+Total pot $0.45 | Rake $0.00
+Seat 1: Suwayyah folded on the Pre-Flop and did not bet
+Seat 2: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 3: Jetfire folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb (button) folded on the Pre-Flop
+Seat 5: Trombinoid (small blind) folded on the Pre-Flop
+Seat 6: eHarmony47 (big blind) did not show and won $0.45
+
+
+Hand #2616970281 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:08:12 UTC
+Ojai 6-max Seat #4 is the button
+Seat 1: aaabbbb ($10.00)
+Seat 2: Daemonized ($10.00)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Pater717 ($30.26)
+Seat 5: Jetfire ($10.00)
+Seat 6: BPintoo96 ($10.00)
+Jetfire posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Daemonized folds
+Suwayyah folds
+Pater717 raises $0.24 to $0.24
+Jetfire folds
+BPintoo96 folds
+Uncalled bet ($0.14) returned to Pater717
+Pater717 does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: aaabbbb folded on the Pre-Flop and did not bet
+Seat 2: Daemonized folded on the Pre-Flop and did not bet
+Seat 3: Suwayyah folded on the Pre-Flop and did not bet
+Seat 4: Pater717 (button) did not show and won $0.25
+Seat 5: Jetfire (small blind) folded on the Pre-Flop
+Seat 6: BPintoo96 (big blind) folded on the Pre-Flop
+
+
+Hand #2616970437 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:08:16 UTC
+Lemon Grove 6-max Seat #1 is the button
+Seat 1: Bizzlist ($10.00)
+Seat 2: aaabbbb ($11.01)
+Seat 3: Suwayyah ($10.53)
+Seat 4: Jetfire ($10.00)
+Seat 5: eHarmony47 ($10.00)
+Seat 6: Trombinoid ($10.00)
+aaabbbb posts the small blind $0.05
+Suwayyah posts the big blind $0.10
+*** HOLE CARDS ***
+Jetfire folds
+eHarmony47 folds
+Bizzlist folds
+aaabbbb folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Bizzlist (button) folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb (small blind) folded on the Pre-Flop
+Seat 3: Suwayyah (big blind) did not show and won $0.15
+Seat 4: Jetfire folded on the Pre-Flop and did not bet
+Seat 5: eHarmony47 folded on the Pre-Flop and did not bet
+Seat 6: Trombinoid and did not bet
+
+
+Hand #2616969536 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:08:17 UTC
+New Holland 6-max Seat #6 is the button
+Seat 1: BPintoo96 ($10.66)
+Seat 2: GPTMS ($10.15)
+Seat 3: eHarmony47 ($11.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($10.00)
+Seat 6: Arturinho15 ($10.00)
+BPintoo96 posts the small blind $0.05
+GPTMS posts the big blind $0.10
+*** HOLE CARDS ***
+eHarmony47 raises $0.25 to $0.25
+aaabbbb folds
+Trombinoid folds
+Arturinho15 folds
+BPintoo96 folds
+GPTMS calls $0.15
+*** FLOP *** [Ks 2d Js]
+Main pot $0.53 | Rake $0.02
+GPTMS checks
+eHarmony47 bets $0.34
+GPTMS calls $0.34
+*** TURN *** [Ks 2d Js] [4s]
+Main pot $1.17 | Rake $0.06
+GPTMS checks
+eHarmony47 bets $0.93
+GPTMS calls $0.93
+*** RIVER *** [Ks 2d Js 4s] [7d]
+Main pot $2.94 | Rake $0.15
+GPTMS checks
+eHarmony47 checks
+*** SHOW DOWN ***
+Main pot $2.94 | Rake $0.15
+GPTMS shows [As 3s]
+GPTMS collected $2.94 from main pot
+*** SUMMARY ***
+Total pot $2.94 | Rake $0.15
+Seat 1: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 2: GPTMS (big blind) showed [As 3s] and won $2.94 with Flush [As Ks Js 4s 3s]
+Seat 3: eHarmony47 did not show and lost
+Seat 4: aaabbbb folded on the Pre-Flop and did not bet
+Seat 5: Trombinoid folded on the Pre-Flop and did not bet
+Seat 6: Arturinho15 (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616970495 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:08:23 UTC
+Merino 6-max Seat #2 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: Jetfire ($10.40)
+Seat 3: UsedParts ($10.00)
+Seat 4: Suwayyah ($10.15)
+Seat 5: aaabbbb ($10.00)
+Seat 6: Luckyshot7 ($10.00)
+UsedParts posts the small blind $0.05
+Suwayyah posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Luckyshot7 folds
+BPintoo96 folds
+Jetfire raises $0.23 to $0.23
+UsedParts folds
+Suwayyah folds
+Uncalled bet ($0.13) returned to Jetfire
+Jetfire does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 2: Jetfire (button) did not show and won $0.25
+Seat 3: UsedParts (small blind) folded on the Pre-Flop
+Seat 4: Suwayyah (big blind) folded on the Pre-Flop
+Seat 5: aaabbbb folded on the Pre-Flop and did not bet
+Seat 6: Luckyshot7 folded on the Pre-Flop and did not bet
+
+
+Hand #2616970215 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:08:33 UTC
+Goreville 9-max Seat #4 is the button
+Seat 1: DellyKing95 ($10.00)
+Seat 2: prib ($10.00)
+Seat 3: YoungPineapple ($4.20)
+Seat 4: HenryGuest ($10.00)
+Seat 5: Suwayyah ($10.00)
+Seat 6: lagger56 ($10.00)
+Seat 7: Drummog ($10.00)
+Seat 8: Trombinoid ($10.00)
+Seat 9: eHarmony47 ($10.00)
+Suwayyah posts the small blind $0.05
+lagger56 posts the big blind $0.10
+*** HOLE CARDS ***
+Trombinoid folds
+eHarmony47 folds
+DellyKing95 folds
+YoungPineapple calls $0.10
+HenryGuest folds
+Suwayyah raises $0.25 to $0.30
+lagger56 raises $1.30 to $1.40
+YoungPineapple folds
+Suwayyah folds
+Uncalled bet ($1.10) returned to lagger56
+lagger56 does not show
+*** SUMMARY ***
+Total pot $0.70 | Rake $0.00
+Seat 1: DellyKing95 folded on the Pre-Flop and did not bet
+Seat 2: prib and did not bet
+Seat 3: YoungPineapple folded on the Pre-Flop
+Seat 4: HenryGuest (button) folded on the Pre-Flop and did not bet
+Seat 5: Suwayyah (small blind) folded on the Pre-Flop
+Seat 6: lagger56 (big blind) did not show and won $0.70
+Seat 7: Drummog and did not bet
+Seat 8: Trombinoid folded on the Pre-Flop and did not bet
+Seat 9: eHarmony47 folded on the Pre-Flop and did not bet
+
+
+Hand #2616970587 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:08:35 UTC
+Ojai 6-max Seat #5 is the button
+Seat 1: aaabbbb ($11.83)
+Seat 2: Daemonized ($10.00)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Pater717 ($10.00)
+Seat 5: Jetfire ($10.00)
+Seat 6: BPintoo96 ($10.00)
+BPintoo96 posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Daemonized folds
+Suwayyah folds
+Pater717 folds
+Jetfire raises $0.23 to $0.23
+BPintoo96 folds
+aaabbbb folds
+Uncalled bet ($0.13) returned to Jetfire
+Jetfire does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: aaabbbb (big blind) folded on the Pre-Flop
+Seat 2: Daemonized folded on the Pre-Flop and did not bet
+Seat 3: Suwayyah folded on the Pre-Flop and did not bet
+Seat 4: Pater717 folded on the Pre-Flop and did not bet
+Seat 5: Jetfire (button) did not show and won $0.25
+Seat 6: BPintoo96 (small blind) folded on the Pre-Flop
+
+
+Hand #2616970407 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:08:36 UTC
+Huron 6-max Seat #1 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: aaabbbb ($11.06)
+Seat 3: Emsand1 ($4.42)
+Seat 5: BPintoo96 ($12.35)
+Seat 6: forthawk ($10.00)
+aaabbbb posts the small blind $0.05
+Emsand1 posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 raises $0.25 to $0.25
+forthawk folds
+Arturinho15 folds
+aaabbbb folds
+Emsand1 calls $0.15
+*** FLOP *** [Tc Jh 3h]
+Main pot $0.53 | Rake $0.02
+Emsand1 checks
+BPintoo96 bets $0.16
+Emsand1 folds
+Uncalled bet ($0.16) returned to BPintoo96
+BPintoo96 does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Seat 1: Arturinho15 (button) folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb (small blind) folded on the Pre-Flop
+Seat 3: Emsand1 (big blind) folded on the Flop
+Seat 5: BPintoo96 did not show and won $0.53
+Seat 6: forthawk folded on the Pre-Flop and did not bet
+
+
+Hand #2616970666 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:08:38 UTC
+Lemon Grove 6-max Seat #2 is the button
+Seat 1: Bizzlist ($10.00)
+Seat 2: aaabbbb ($10.96)
+Seat 3: Suwayyah ($10.58)
+Seat 4: Jetfire ($10.00)
+Seat 5: eHarmony47 ($10.00)
+Seat 6: Trombinoid ($10.00)
+Suwayyah posts the small blind $0.05
+Jetfire posts the big blind $0.10
+*** HOLE CARDS ***
+eHarmony47 folds
+Bizzlist folds
+aaabbbb raises $0.20 to $0.20
+Suwayyah folds
+Jetfire folds
+Uncalled bet ($0.10) returned to aaabbbb
+aaabbbb does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Bizzlist folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb (button) did not show and won $0.25
+Seat 3: Suwayyah (small blind) folded on the Pre-Flop
+Seat 4: Jetfire (big blind) folded on the Pre-Flop
+Seat 5: eHarmony47 folded on the Pre-Flop and did not bet
+Seat 6: Trombinoid and did not bet
+
+
+Hand #2616970500 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:08:44 UTC
+Raceland 6-max Seat #5 is the button
+Seat 1: Suwayyah ($10.15)
+Seat 2: BPintoo96 ($10.00)
+Seat 3: Jetfire ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($10.00)
+Seat 6: eHarmony47 ($10.53)
+eHarmony47 posts the small blind $0.05
+Suwayyah posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+Jetfire folds
+aaabbbb folds
+Trombinoid folds
+eHarmony47 raises $0.25 to $0.30
+Suwayyah calls $0.20
+*** FLOP *** [7h 3s Jc]
+Main pot $0.57 | Rake $0.03
+eHarmony47 bets $0.37
+Suwayyah folds
+Uncalled bet ($0.37) returned to eHarmony47
+eHarmony47 does not show
+*** SUMMARY ***
+Total pot $0.57 | Rake $0.03
+Seat 1: Suwayyah (big blind) folded on the Flop
+Seat 2: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 3: Jetfire folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb folded on the Pre-Flop and did not bet
+Seat 5: Trombinoid (button) folded on the Pre-Flop and did not bet
+Seat 6: eHarmony47 (small blind) did not show and won $0.57
+
+
+Hand #2616970757 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:08:50 UTC
+Merino 6-max Seat #3 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: Jetfire ($10.55)
+Seat 3: UsedParts ($10.00)
+Seat 4: Suwayyah ($10.05)
+Seat 5: aaabbbb ($11.64)
+Seat 6: Luckyshot7 ($10.00)
+Suwayyah posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Luckyshot7 folds
+BPintoo96 folds
+Jetfire raises $0.23 to $0.23
+UsedParts raises $0.68 to $0.68
+Suwayyah folds
+aaabbbb folds
+Jetfire folds
+Uncalled bet ($0.45) returned to UsedParts
+UsedParts does not show
+*** SUMMARY ***
+Total pot $0.61 | Rake $0.00
+Seat 1: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 2: Jetfire folded on the Pre-Flop
+Seat 3: UsedParts (button) did not show and won $0.61
+Seat 4: Suwayyah (small blind) folded on the Pre-Flop
+Seat 5: aaabbbb (big blind) folded on the Pre-Flop
+Seat 6: Luckyshot7 folded on the Pre-Flop and did not bet
+
+
+Hand #2616970369 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:08:53 UTC
+East Palo Alto 6-max Seat #6 is the button
+Seat 1: Arturinho15 ($14.41)
+Seat 3: Trombinoid ($11.32)
+Seat 4: aaabbbb ($10.00)
+Seat 5: BPintoo96 ($17.29)
+Seat 6: Volodya777 ($10.00)
+Arturinho15 posts the small blind $0.05
+Trombinoid posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+BPintoo96 raises $0.25 to $0.25
+Volodya777 folds
+Arturinho15 calls $0.20
+Trombinoid folds
+*** FLOP *** [3c 5h As]
+Main pot $0.57 | Rake $0.03
+Arturinho15 checks
+BPintoo96 bets $0.18
+Arturinho15 calls $0.18
+*** TURN *** [3c 5h As] [Ad]
+Main pot $0.92 | Rake $0.04
+Arturinho15 checks
+BPintoo96 bets $0.71
+Arturinho15 folds
+Uncalled bet ($0.71) returned to BPintoo96
+BPintoo96 does not show
+*** SUMMARY ***
+Total pot $0.92 | Rake $0.04
+Seat 1: Arturinho15 (small blind) folded on the Turn
+Seat 3: Trombinoid (big blind) folded on the Pre-Flop
+Seat 4: aaabbbb folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 did not show and won $0.92
+Seat 6: Volodya777 (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616970911 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:08:59 UTC
+Ojai 6-max Seat #6 is the button
+Seat 1: aaabbbb ($11.73)
+Seat 2: Daemonized ($9.97)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Pater717 ($10.00)
+Seat 5: Jetfire ($10.00)
+Seat 6: BPintoo96 ($10.00)
+aaabbbb posts the small blind $0.05
+Daemonized posts the big blind $0.10
+*** HOLE CARDS ***
+Suwayyah folds
+Pater717 folds
+Jetfire folds
+BPintoo96 raises $0.25 to $0.25
+aaabbbb folds
+Daemonized folds
+Uncalled bet ($0.15) returned to BPintoo96
+BPintoo96 does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: aaabbbb (small blind) folded on the Pre-Flop
+Seat 2: Daemonized (big blind) folded on the Pre-Flop
+Seat 3: Suwayyah folded on the Pre-Flop and did not bet
+Seat 4: Pater717 folded on the Pre-Flop and did not bet
+Seat 5: Jetfire folded on the Pre-Flop and did not bet
+Seat 6: BPintoo96 (button) did not show and won $0.25
+
+
+Hand #2616970912 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:08:59 UTC
+Lemon Grove 6-max Seat #3 is the button
+Seat 1: Bizzlist ($10.00)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Jetfire ($10.00)
+Seat 5: eHarmony47 ($10.00)
+Seat 6: Trombinoid ($10.00)
+Jetfire posts the small blind $0.05
+eHarmony47 posts the big blind $0.10
+*** HOLE CARDS ***
+Bizzlist folds
+aaabbbb folds
+Suwayyah folds
+Jetfire raises $0.25 to $0.30
+eHarmony47 folds
+Uncalled bet ($0.20) returned to Jetfire
+Jetfire does not show
+*** SUMMARY ***
+Total pot $0.20 | Rake $0.00
+Seat 1: Bizzlist folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb folded on the Pre-Flop and did not bet
+Seat 3: Suwayyah (button) folded on the Pre-Flop and did not bet
+Seat 4: Jetfire (small blind) did not show and won $0.20
+Seat 5: eHarmony47 (big blind) folded on the Pre-Flop
+Seat 6: Trombinoid and did not bet
+
+
+Hand #2616970689 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:09:05 UTC
+New Holland 6-max Seat #1 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: GPTMS ($11.57)
+Seat 3: eHarmony47 ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($10.00)
+Seat 6: Arturinho15 ($11.20)
+GPTMS posts the small blind $0.05
+eHarmony47 posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Trombinoid folds
+Arturinho15 raises $0.25 to $0.25
+BPintoo96 folds
+GPTMS folds
+eHarmony47 calls $0.15
+*** FLOP *** [Ac 8h 4s]
+Main pot $0.53 | Rake $0.02
+eHarmony47 checks
+Arturinho15 bets $0.23
+eHarmony47 folds
+Uncalled bet ($0.23) returned to Arturinho15
+Arturinho15 does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Seat 1: BPintoo96 (button) folded on the Pre-Flop and did not bet
+Seat 2: GPTMS (small blind) folded on the Pre-Flop
+Seat 3: eHarmony47 (big blind) folded on the Flop
+Seat 4: aaabbbb folded on the Pre-Flop and did not bet
+Seat 5: Trombinoid folded on the Pre-Flop and did not bet
+Seat 6: Arturinho15 did not show and won $0.53
+
+
+Hand #2616970186 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:09:05 UTC
+Washington 6-max Seat #5 is the button
+Seat 1: mnolan334 ($12.35)
+Seat 2: Trombinoid ($10.00)
+Seat 4: BigJimandtheTwins ($6.19)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: adogmorg777 ($6.29)
+adogmorg777 posts the small blind $0.05
+mnolan334 posts the big blind $0.10
+BigJimandtheTwins posts dead $0.15
+*** HOLE CARDS ***
+Trombinoid folds
+BigJimandtheTwins checks
+BPintoo96 folds
+adogmorg777 calls $0.05
+mnolan334 raises $0.20 to $0.30
+BigJimandtheTwins calls $0.20
+adogmorg777 calls $0.20
+*** FLOP *** [5h Qd 8h]
+Main pot $0.91 | Rake $0.04
+adogmorg777 checks
+mnolan334 checks
+BigJimandtheTwins checks
+*** TURN *** [5h Qd 8h] [As]
+Main pot $0.91 | Rake $0.04
+adogmorg777 bets $0.25
+mnolan334 calls $0.25
+BigJimandtheTwins folds
+*** RIVER *** [5h Qd 8h As] [4h]
+Main pot $1.38 | Rake $0.07
+adogmorg777 bets $0.30
+mnolan334 raises $11.80 to $11.80 and is all-in
+adogmorg777 folds
+Uncalled bet ($11.50) returned to mnolan334
+mnolan334 does not show
+*** SUMMARY ***
+Total pot $1.95 | Rake $0.10
+Seat 1: mnolan334 (big blind) did not show and won $1.95
+Seat 2: Trombinoid folded on the Pre-Flop and did not bet
+Seat 4: BigJimandtheTwins folded on the Turn
+Seat 5: BPintoo96 (button) folded on the Pre-Flop and did not bet
+Seat 6: adogmorg777 (small blind) folded on the River
+
+
+Hand #2616971253 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:09:31 UTC
+New Holland 6-max Seat #2 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: GPTMS ($10.00)
+Seat 3: eHarmony47 ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($13.66)
+Seat 6: Arturinho15 ($10.00)
+eHarmony47 posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Trombinoid raises $0.25 to $0.25
+Arturinho15 folds
+BPintoo96 folds
+GPTMS folds
+eHarmony47 folds
+aaabbbb folds
+Uncalled bet ($0.15) returned to Trombinoid
+Trombinoid does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 2: GPTMS (button) folded on the Pre-Flop and did not bet
+Seat 3: eHarmony47 (small blind) folded on the Pre-Flop
+Seat 4: aaabbbb (big blind) folded on the Pre-Flop
+Seat 5: Trombinoid did not show and won $0.25
+Seat 6: Arturinho15 folded on the Pre-Flop and did not bet
+
+
+Hand #2616971108 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:09:32 UTC
+East Palo Alto 6-max Seat #1 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 3: Trombinoid ($11.22)
+Seat 4: aaabbbb ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: Volodya777 ($10.00)
+Trombinoid posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+Volodya777 folds
+Arturinho15 folds
+Trombinoid raises $0.25 to $0.30
+aaabbbb calls $0.20
+*** FLOP *** [Jc 4c Ks]
+Main pot $0.57 | Rake $0.03
+Trombinoid checks
+aaabbbb bets $0.33
+Trombinoid raises $1.27 to $1.27
+aaabbbb folds
+Uncalled bet ($0.94) returned to Trombinoid
+Trombinoid does not show
+*** SUMMARY ***
+Total pot $1.20 | Rake $0.06
+Seat 1: Arturinho15 (button) folded on the Pre-Flop and did not bet
+Seat 3: Trombinoid (small blind) did not show and won $1.20
+Seat 4: aaabbbb (big blind) folded on the Flop
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 6: Volodya777 folded on the Pre-Flop and did not bet
+
+
+Hand #2616971257 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:09:35 UTC
+Washington 6-max Seat #6 is the button
+Seat 1: mnolan334 ($13.45)
+Seat 2: Trombinoid ($10.00)
+Seat 3: Suwayyah ($10.00)
+Seat 4: BigJimandtheTwins ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: adogmorg777 ($10.00)
+mnolan334 posts the small blind $0.05
+Trombinoid posts the big blind $0.10
+*** HOLE CARDS ***
+BigJimandtheTwins folds
+BPintoo96 folds
+adogmorg777 folds
+mnolan334 raises $0.25 to $0.30
+Trombinoid raises $0.80 to $0.90
+mnolan334 folds
+Uncalled bet ($0.60) returned to Trombinoid
+Trombinoid does not show
+*** SUMMARY ***
+Total pot $0.60 | Rake $0.00
+Seat 1: mnolan334 (small blind) folded on the Pre-Flop
+Seat 2: Trombinoid (big blind) did not show and won $0.60
+Seat 3: Suwayyah and did not bet
+Seat 4: BigJimandtheTwins folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 6: adogmorg777 (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616970890 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:09:38 UTC
+Huron 6-max Seat #2 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: aaabbbb ($11.01)
+Seat 3: Emsand1 ($4.17)
+Seat 5: BPintoo96 ($12.63)
+Seat 6: forthawk ($14.59)
+Emsand1 posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+forthawk raises $0.30 to $0.30
+Arturinho15 folds
+aaabbbb raises $0.90 to $0.90
+Emsand1 folds
+BPintoo96 folds
+forthawk calls $0.60
+*** FLOP *** [6h 5s 9c]
+Main pot $1.86 | Rake $0.09
+forthawk checks
+aaabbbb checks
+*** TURN *** [6h 5s 9c] [Ah]
+Main pot $1.86 | Rake $0.09
+forthawk checks
+aaabbbb bets $1.19
+forthawk calls $1.19
+*** RIVER *** [6h 5s 9c Ah] [2c]
+Main pot $4.12 | Rake $0.21
+forthawk bets $1.35
+aaabbbb calls $1.35
+*** SHOW DOWN ***
+Main pot $6.68 | Rake $0.35
+forthawk shows [Ad Kc]
+forthawk collected $6.68 from main pot
+*** SUMMARY ***
+Total pot $6.68 | Rake $0.35
+Seat 1: Arturinho15 folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb (button) did not show and lost
+Seat 3: Emsand1 (small blind) folded on the Pre-Flop
+Seat 5: BPintoo96 (big blind) folded on the Pre-Flop
+Seat 6: forthawk showed [Ad Kc] and won $6.68 with OnePair [Ah Ad Kc 9c 6h]
+
+
+Hand #2616971070 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:09:41 UTC
+Merino 6-max Seat #4 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: Jetfire ($10.00)
+Seat 3: UsedParts ($10.00)
+Seat 4: Suwayyah ($10.00)
+Seat 5: aaabbbb ($11.54)
+Seat 6: Luckyshot7 ($3.99)
+aaabbbb posts the small blind $0.05
+Luckyshot7 posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+Jetfire folds
+UsedParts folds
+Suwayyah raises $0.25 to $0.25
+aaabbbb folds
+Luckyshot7 calls $0.15
+*** FLOP *** [Qh 7h 9s]
+Main pot $0.53 | Rake $0.02
+Luckyshot7 checks
+Suwayyah bets $0.39
+Luckyshot7 calls $0.39
+*** TURN *** [Qh 7h 9s] [5c]
+Main pot $1.27 | Rake $0.06
+Luckyshot7 checks
+Suwayyah bets $0.95
+Luckyshot7 folds
+Uncalled bet ($0.95) returned to Suwayyah
+Suwayyah does not show
+*** SUMMARY ***
+Total pot $1.27 | Rake $0.06
+Seat 1: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 2: Jetfire folded on the Pre-Flop and did not bet
+Seat 3: UsedParts folded on the Pre-Flop and did not bet
+Seat 4: Suwayyah (button) did not show and won $1.27
+Seat 5: aaabbbb (small blind) folded on the Pre-Flop
+Seat 6: Luckyshot7 (big blind) folded on the Turn
+
+
+Hand #2616971189 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:09:49 UTC
+Ojai 6-max Seat #1 is the button
+Seat 1: aaabbbb ($10.00)
+Seat 2: Daemonized ($9.87)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Pater717 ($30.41)
+Seat 5: Jetfire ($10.00)
+Seat 6: BPintoo96 ($10.00)
+Daemonized posts the small blind $0.05
+Suwayyah posts the big blind $0.10
+*** HOLE CARDS ***
+Pater717 raises $0.24 to $0.24
+Jetfire folds
+BPintoo96 folds
+aaabbbb folds
+Daemonized calls $0.19
+Suwayyah folds
+*** FLOP *** [8c As 2s]
+Main pot $0.56 | Rake $0.02
+Daemonized checks
+Pater717 bets $0.29
+Daemonized calls $0.29
+*** TURN *** [8c As 2s] [5s]
+Main pot $1.11 | Rake $0.05
+Daemonized bets $0.58
+Pater717 folds
+Uncalled bet ($0.58) returned to Daemonized
+Daemonized does not show
+*** SUMMARY ***
+Total pot $1.11 | Rake $0.05
+Seat 1: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 2: Daemonized (small blind) did not show and won $1.11
+Seat 3: Suwayyah (big blind) folded on the Pre-Flop
+Seat 4: Pater717 folded on the Turn
+Seat 5: Jetfire folded on the Pre-Flop and did not bet
+Seat 6: BPintoo96 folded on the Pre-Flop and did not bet
+
+
+Hand #2616970983 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:09:51 UTC
+Raceland 6-max Seat #6 is the button
+Seat 1: Suwayyah ($10.00)
+Seat 2: BPintoo96 ($12.42)
+Seat 3: Jetfire ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($19.73)
+Seat 6: eHarmony47 ($10.00)
+Suwayyah posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+Jetfire folds
+aaabbbb folds
+Trombinoid raises $0.25 to $0.25
+eHarmony47 folds
+Suwayyah folds
+BPintoo96 calls $0.15
+*** FLOP *** [8d 7s 6c]
+Main pot $0.53 | Rake $0.02
+BPintoo96 checks
+Trombinoid checks
+*** TURN *** [8d 7s 6c] [Kh]
+Main pot $0.53 | Rake $0.02
+BPintoo96 bets $0.38
+Trombinoid folds
+Uncalled bet ($0.38) returned to BPintoo96
+BPintoo96 does not show
+*** SUMMARY ***
+Total pot $0.53 | Rake $0.02
+Seat 1: Suwayyah (small blind) folded on the Pre-Flop
+Seat 2: BPintoo96 (big blind) did not show and won $0.53
+Seat 3: Jetfire folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb folded on the Pre-Flop and did not bet
+Seat 5: Trombinoid folded on the Turn
+Seat 6: eHarmony47 (button) folded on the Pre-Flop and did not bet
+
+
+Hand #2616971218 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:09:58 UTC
+Lemon Grove 6-max Seat #4 is the button
+Seat 1: Bizzlist ($10.00)
+Seat 2: aaabbbb ($11.11)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Jetfire ($10.00)
+Seat 5: eHarmony47 ($10.00)
+Seat 6: Trombinoid ($10.00)
+eHarmony47 posts the small blind $0.05
+Trombinoid posts the big blind $0.10
+*** HOLE CARDS ***
+Bizzlist folds
+aaabbbb raises $0.20 to $0.20
+Suwayyah folds
+Jetfire folds
+eHarmony47 folds
+Trombinoid calls $0.10
+*** FLOP *** [Js 4h 2c]
+Main pot $0.43 | Rake $0.02
+Trombinoid checks
+aaabbbb checks
+*** TURN *** [Js 4h 2c] [Jh]
+Main pot $0.43 | Rake $0.02
+Trombinoid bets $0.22
+aaabbbb folds
+Uncalled bet ($0.22) returned to Trombinoid
+Trombinoid does not show
+*** SUMMARY ***
+Total pot $0.43 | Rake $0.02
+Seat 1: Bizzlist folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb folded on the Turn
+Seat 3: Suwayyah folded on the Pre-Flop and did not bet
+Seat 4: Jetfire (button) folded on the Pre-Flop and did not bet
+Seat 5: eHarmony47 (small blind) folded on the Pre-Flop
+Seat 6: Trombinoid (big blind) did not show and won $0.43
+
+
+Hand #2616971604 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:09:59 UTC
+New Holland 6-max Seat #3 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: GPTMS ($10.00)
+Seat 3: eHarmony47 ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($13.81)
+Seat 6: Arturinho15 ($10.00)
+aaabbbb posts the small blind $0.05
+Trombinoid posts the big blind $0.10
+*** HOLE CARDS ***
+Arturinho15 folds
+BPintoo96 folds
+GPTMS folds
+eHarmony47 folds
+aaabbbb folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 2: GPTMS folded on the Pre-Flop and did not bet
+Seat 3: eHarmony47 (button) folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb (small blind) folded on the Pre-Flop
+Seat 5: Trombinoid (big blind) did not show and won $0.15
+Seat 6: Arturinho15 folded on the Pre-Flop and did not bet
+
+
+Hand #2616971705 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:10:01 UTC
+Huron 6-max Seat #3 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Emsand1 ($10.00)
+Seat 5: BPintoo96 ($12.53)
+Seat 6: forthawk ($17.83)
+BPintoo96 posts the small blind $0.05
+forthawk posts the big blind $0.10
+*** HOLE CARDS ***
+Arturinho15 folds
+aaabbbb raises $0.20 to $0.20
+Emsand1 folds
+BPintoo96 folds
+forthawk folds
+Uncalled bet ($0.10) returned to aaabbbb
+aaabbbb does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: Arturinho15 folded on the Pre-Flop and did not bet
+Seat 2: aaabbbb did not show and won $0.25
+Seat 3: Emsand1 (button) folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 6: forthawk (big blind) folded on the Pre-Flop
+
+
+Hand #2616970884 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:10:02 UTC
+Goreville 9-max Seat #5 is the button
+Seat 1: DellyKing95 ($10.00)
+Seat 2: prib ($10.00)
+Seat 3: YoungPineapple ($10.00)
+Seat 4: HenryGuest ($10.00)
+Seat 5: Suwayyah ($10.00)
+Seat 6: lagger56 ($10.40)
+Seat 7: Drummog ($10.00)
+Seat 8: Trombinoid ($10.00)
+Seat 9: eHarmony47 ($10.00)
+lagger56 posts the small blind $0.05
+Drummog posts the big blind $0.10
+*** HOLE CARDS ***
+Trombinoid folds
+eHarmony47 folds
+DellyKing95 folds
+YoungPineapple folds
+HenryGuest folds
+Suwayyah raises $0.25 to $0.25
+lagger56 folds
+Drummog raises $0.70 to $0.80
+Suwayyah calls $0.55
+*** FLOP *** [2d As 5c]
+Main pot $1.57 | Rake $0.08
+Drummog bets $0.97
+Suwayyah calls $0.97
+*** TURN *** [2d As 5c] [8h]
+Main pot $3.42 | Rake $0.17
+Drummog bets $1.79
+Suwayyah calls $1.79
+*** RIVER *** [2d As 5c 8h] [9s]
+Main pot $6.82 | Rake $0.35
+Drummog checks
+Suwayyah checks
+*** SHOW DOWN ***
+Main pot $6.82 | Rake $0.35
+Suwayyah shows [Ts Ad]
+Suwayyah collected $6.82 from main pot
+*** SUMMARY ***
+Total pot $6.82 | Rake $0.35
+Seat 1: DellyKing95 folded on the Pre-Flop and did not bet
+Seat 2: prib and did not bet
+Seat 3: YoungPineapple folded on the Pre-Flop and did not bet
+Seat 4: HenryGuest folded on the Pre-Flop and did not bet
+Seat 5: Suwayyah (button) showed [Ts Ad] and won $6.82 with OnePair [As Ad Ts 9s 8h]
+Seat 6: lagger56 (small blind) folded on the Pre-Flop
+Seat 7: Drummog (big blind) did not show and lost
+Seat 8: Trombinoid folded on the Pre-Flop and did not bet
+Seat 9: eHarmony47 folded on the Pre-Flop and did not bet
+
+
+Hand #2616971733 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:10:08 UTC
+Merino 6-max Seat #5 is the button
+Seat 1: BPintoo96 ($14.98)
+Seat 2: Jetfire ($10.00)
+Seat 3: UsedParts ($10.00)
+Seat 4: Suwayyah ($10.00)
+Seat 5: aaabbbb ($10.00)
+Seat 6: Luckyshot7 ($3.35)
+Luckyshot7 posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+Jetfire folds
+UsedParts folds
+Suwayyah folds
+aaabbbb folds
+Luckyshot7 raises $0.15 to $0.20
+BPintoo96 folds
+Uncalled bet ($0.10) returned to Luckyshot7
+Luckyshot7 does not show
+*** SUMMARY ***
+Total pot $0.20 | Rake $0.00
+Seat 1: BPintoo96 (big blind) folded on the Pre-Flop
+Seat 2: Jetfire folded on the Pre-Flop and did not bet
+Seat 3: UsedParts folded on the Pre-Flop and did not bet
+Seat 4: Suwayyah folded on the Pre-Flop and did not bet
+Seat 5: aaabbbb (button) folded on the Pre-Flop and did not bet
+Seat 6: Luckyshot7 (small blind) did not show and won $0.20
+
+
+Hand #2616971660 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:10:11 UTC
+Washington 6-max Seat #1 is the button
+Seat 1: mnolan334 ($10.00)
+Seat 2: Trombinoid ($10.30)
+Seat 3: Suwayyah ($10.00)
+Seat 4: BigJimandtheTwins ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: adogmorg777 ($10.00)
+Trombinoid posts the small blind $0.05
+Suwayyah posts the big blind $0.10
+*** HOLE CARDS ***
+BigJimandtheTwins folds
+BPintoo96 folds
+adogmorg777 folds
+mnolan334 folds
+Trombinoid folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: mnolan334 (button) folded on the Pre-Flop and did not bet
+Seat 2: Trombinoid (small blind) folded on the Pre-Flop
+Seat 3: Suwayyah (big blind) did not show and won $0.15
+Seat 4: BigJimandtheTwins folded on the Pre-Flop and did not bet
+Seat 5: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 6: adogmorg777 folded on the Pre-Flop and did not bet
+
+
+Hand #2616971617 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:10:11 UTC
+East Palo Alto 6-max Seat #3 is the button
+Seat 1: Arturinho15 ($10.00)
+Seat 2: eHarmony47 ($10.00)
+Seat 3: Trombinoid ($11.79)
+Seat 4: aaabbbb ($10.00)
+Seat 5: BPintoo96 ($17.78)
+Seat 6: Volodya777 ($10.00)
+aaabbbb posts the small blind $0.05
+BPintoo96 posts the big blind $0.10
+*** HOLE CARDS ***
+Volodya777 folds
+Arturinho15 folds
+Trombinoid raises $0.25 to $0.25
+aaabbbb raises $1.10 to $1.15
+BPintoo96 folds
+Trombinoid folds
+Uncalled bet ($0.90) returned to aaabbbb
+aaabbbb does not show
+*** SUMMARY ***
+Total pot $0.60 | Rake $0.00
+Seat 1: Arturinho15 folded on the Pre-Flop and did not bet
+Seat 2: eHarmony47 and did not bet
+Seat 3: Trombinoid (button) folded on the Pre-Flop
+Seat 4: aaabbbb (small blind) did not show and won $0.60
+Seat 5: BPintoo96 (big blind) folded on the Pre-Flop
+Seat 6: Volodya777 folded on the Pre-Flop and did not bet
+
+
+Hand #2616971824 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:10:13 UTC
+Ojai 6-max Seat #2 is the button
+Seat 1: aaabbbb ($10.00)
+Seat 2: Daemonized ($10.45)
+Seat 3: Suwayyah ($10.00)
+Seat 4: Pater717 ($29.88)
+Seat 5: Jetfire ($10.00)
+Seat 6: BPintoo96 ($10.00)
+Suwayyah posts the small blind $0.05
+Pater717 posts the big blind $0.10
+*** HOLE CARDS ***
+Jetfire folds
+BPintoo96 folds
+aaabbbb folds
+Daemonized raises $0.22 to $0.22
+Suwayyah raises $0.95 to $1.00
+Pater717 folds
+Daemonized folds
+Uncalled bet ($0.78) returned to Suwayyah
+Suwayyah does not show
+*** SUMMARY ***
+Total pot $0.54 | Rake $0.00
+Seat 1: aaabbbb folded on the Pre-Flop and did not bet
+Seat 2: Daemonized (button) folded on the Pre-Flop
+Seat 3: Suwayyah (small blind) did not show and won $0.54
+Seat 4: Pater717 (big blind) folded on the Pre-Flop
+Seat 5: Jetfire folded on the Pre-Flop and did not bet
+Seat 6: BPintoo96 folded on the Pre-Flop and did not bet
+
+
+Hand #2616971951 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:10:13 UTC
+Huron 6-max Seat #5 is the button
+Seat 1: Arturinho15 ($10.84)
+Seat 2: aaabbbb ($10.00)
+Seat 3: Emsand1 ($10.00)
+Seat 4: PcklFngrs ($10.00)
+Seat 5: BPintoo96 ($10.00)
+Seat 6: forthawk ($17.73)
+forthawk posts the small blind $0.05
+Arturinho15 posts the big blind $0.10
+*** HOLE CARDS ***
+aaabbbb folds
+Emsand1 folds
+BPintoo96 folds
+forthawk folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Arturinho15 (big blind) did not show and won $0.15
+Seat 2: aaabbbb folded on the Pre-Flop and did not bet
+Seat 3: Emsand1 folded on the Pre-Flop and did not bet
+Seat 4: PcklFngrs and did not bet
+Seat 5: BPintoo96 (button) folded on the Pre-Flop and did not bet
+Seat 6: forthawk (small blind) folded on the Pre-Flop
+
+
+Hand #2616971822 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:10:19 UTC
+Raceland 6-max Seat #1 is the button
+Seat 1: Suwayyah ($10.00)
+Seat 2: BPintoo96 ($12.70)
+Seat 3: Jetfire ($10.00)
+Seat 4: aaabbbb ($18.39)
+Seat 5: Trombinoid ($10.00)
+Seat 6: eHarmony47 ($10.00)
+BPintoo96 posts the small blind $0.05
+aaabbbb posts the big blind $0.10
+*** HOLE CARDS ***
+Trombinoid folds
+eHarmony47 folds
+Suwayyah folds
+BPintoo96 folds
+*** SUMMARY ***
+Total pot $0.15 | Rake $0.00
+Seat 1: Suwayyah (button) folded on the Pre-Flop and did not bet
+Seat 2: BPintoo96 (small blind) folded on the Pre-Flop
+Seat 3: Jetfire and did not bet
+Seat 4: aaabbbb (big blind) did not show and won $0.15
+Seat 5: Trombinoid folded on the Pre-Flop and did not bet
+Seat 6: eHarmony47 folded on the Pre-Flop and did not bet
+
+
+Hand #2616971953 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:10:23 UTC
+New Holland 6-max Seat #4 is the button
+Seat 1: BPintoo96 ($10.00)
+Seat 2: GPTMS ($10.00)
+Seat 3: eHarmony47 ($10.00)
+Seat 4: aaabbbb ($10.00)
+Seat 5: Trombinoid ($13.86)
+Seat 6: Arturinho15 ($11.48)
+Trombinoid posts the small blind $0.05
+Arturinho15 posts the big blind $0.10
+*** HOLE CARDS ***
+BPintoo96 folds
+GPTMS folds
+eHarmony47 folds
+aaabbbb raises $0.20 to $0.20
+Trombinoid folds
+Arturinho15 folds
+Uncalled bet ($0.10) returned to aaabbbb
+aaabbbb does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: BPintoo96 folded on the Pre-Flop and did not bet
+Seat 2: GPTMS folded on the Pre-Flop and did not bet
+Seat 3: eHarmony47 folded on the Pre-Flop and did not bet
+Seat 4: aaabbbb (button) did not show and won $0.25
+Seat 5: Trombinoid (small blind) folded on the Pre-Flop
+Seat 6: Arturinho15 (big blind) folded on the Pre-Flop
+
+
+Hand #2616971990 - Holdem (No Limit) - $0.05/$0.10 - 2025/12/08 21:10:27 UTC
+Goreville 9-max Seat #6 is the button
+Seat 1: DellyKing95 ($10.00)
+Seat 2: prib ($10.00)
+Seat 3: YoungPineapple ($4.10)
+Seat 4: HenryGuest ($10.00)
+Seat 5: Suwayyah ($10.00)
+Seat 6: lagger56 ($10.00)
+Seat 7: Drummog ($6.44)
+Seat 8: Trombinoid ($18.09)
+Seat 9: eHarmony47 ($10.00)
+Drummog posts the small blind $0.05
+Trombinoid posts the big blind $0.10
+*** HOLE CARDS ***
+eHarmony47 folds
+DellyKing95 folds
+YoungPineapple raises $0.25 to $0.25
+HenryGuest folds
+Suwayyah folds
+lagger56 folds
+Drummog folds
+Trombinoid folds
+Uncalled bet ($0.15) returned to YoungPineapple
+YoungPineapple does not show
+*** SUMMARY ***
+Total pot $0.25 | Rake $0.00
+Seat 1: DellyKing95 folded on the Pre-Flop and did not bet
+Seat 2: prib and did not bet
+Seat 3: YoungPineapple did not show and won $0.25
+Seat 4: HenryGuest folded on the Pre-Flop and did not bet
+Seat 5: Suwayyah folded on the Pre-Flop and did not bet
+Seat 6: lagger56 (button) folded on the Pre-Flop and did not bet
+Seat 7: Drummog (small blind) folded on the Pre-Flop
+Seat 8: Trombinoid (big blind) folded on the Pre-Flop
+Seat 9: eHarmony47 folded on the Pre-Flop and did not bet
+
