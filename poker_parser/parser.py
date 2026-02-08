@@ -1,11 +1,14 @@
 from __future__ import annotations
 
 import re
+import sys
+import time
 from collections import defaultdict
 from dataclasses import dataclass
 from datetime import datetime
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
+from typing import TextIO
 from typing import Iterator
 
 from .models import (
@@ -100,6 +103,7 @@ class ParseException(Exception):
 class _HandBlock:
     start_line: int
     text: str
+    end_byte_offset: int
 
 
 def parse_hand(raw_hand: str, context: ParseContext) -> ParseResult:
@@ -137,6 +141,23 @@ def parse_hand(raw_hand: str, context: ParseContext) -> ParseResult:
 def parse_files(paths: list[Path], config: ParseConfig) -> ParseRunSummary:
     summary = ParseRunSummary(files_processed=len(paths))
     errors_path = config.errors_path or Path(f"{config.output_path}.errors.jsonl")
+    total_bytes = sum(path.stat().st_size for path in paths if path.is_file())
+    processed_bytes_so_far = 0
+    progress_printer = _ProgressPrinter(
+        enabled=config.show_progress,
+        update_interval_seconds=config.progress_update_interval_seconds,
+    )
+    progress_printer.maybe_render(
+        processed_bytes=0,
+        total_bytes=total_bytes,
+        file_index=0,
+        total_files=len(paths),
+        file_name="starting",
+        hands_seen=0,
+        hands_written=0,
+        hands_failed=0,
+        force=True,
+    )
 
     if config.site_name is None:
         summary.warnings.append("site_name not provided; defaulting to 'Unknown Site'.")
@@ -150,7 +171,8 @@ def parse_files(paths: list[Path], config: ParseConfig) -> ParseRunSummary:
     with HandWriter(config.output_path, config.output_format) as hand_writer, ErrorWriter(
         errors_path
     ) as error_writer:
-        for path in paths:
+        for file_index, path in enumerate(paths, start=1):
+            file_size = path.stat().st_size if path.is_file() else 0
             currency = _resolve_currency(config.currency, path)
             for block in _iter_hand_blocks(path):
                 summary.hands_seen += 1
@@ -187,6 +209,31 @@ def parse_files(paths: list[Path], config: ParseConfig) -> ParseRunSummary:
                     summary.add_error(generic_error.error_code)
                     error_writer.write(generic_error)
 
+                progress_printer.maybe_render(
+                    processed_bytes=min(processed_bytes_so_far + block.end_byte_offset, total_bytes),
+                    total_bytes=total_bytes,
+                    file_index=file_index,
+                    total_files=len(paths),
+                    file_name=path.name,
+                    hands_seen=summary.hands_seen,
+                    hands_written=summary.hands_written,
+                    hands_failed=summary.hands_failed,
+                )
+
+            processed_bytes_so_far += file_size
+            progress_printer.maybe_render(
+                processed_bytes=min(processed_bytes_so_far, total_bytes),
+                total_bytes=total_bytes,
+                file_index=file_index,
+                total_files=len(paths),
+                file_name=path.name,
+                hands_seen=summary.hands_seen,
+                hands_written=summary.hands_written,
+                hands_failed=summary.hands_failed,
+                force=True,
+            )
+
+    progress_printer.finish()
     return summary
 
 
@@ -202,18 +249,29 @@ def _resolve_currency(config_currency: str | None, path: Path) -> str:
 def _iter_hand_blocks(path: Path) -> Iterator[_HandBlock]:
     current_lines: list[str] = []
     current_start = 0
+    bytes_read = 0
     with path.open("r", encoding="utf-8", errors="replace") as handle:
         for line_number, raw_line in enumerate(handle, start=1):
+            line_bytes = len(raw_line.encode("utf-8", errors="replace"))
+            bytes_read += line_bytes
             line = raw_line.rstrip("\n").rstrip("\r")
             if line.startswith("Hand #"):
                 if current_lines:
-                    yield _HandBlock(start_line=current_start, text="\n".join(current_lines))
+                    yield _HandBlock(
+                        start_line=current_start,
+                        text="\n".join(current_lines),
+                        end_byte_offset=bytes_read - line_bytes,
+                    )
                 current_start = line_number
                 current_lines = [line]
             elif current_lines:
                 current_lines.append(line)
         if current_lines:
-            yield _HandBlock(start_line=current_start, text="\n".join(current_lines))
+            yield _HandBlock(
+                start_line=current_start,
+                text="\n".join(current_lines),
+                end_byte_offset=bytes_read,
+            )
 
 
 def _parse_hand_block(raw_hand: str) -> ParsedHand:
@@ -574,3 +632,59 @@ def _excerpt(raw_hand: str, max_chars: int = 240) -> str:
     if len(cleaned) <= max_chars:
         return cleaned
     return f"{cleaned[:max_chars]}..."
+
+
+class _ProgressPrinter:
+    def __init__(self, *, enabled: bool, update_interval_seconds: float):
+        self.enabled = enabled
+        self.update_interval_seconds = max(update_interval_seconds, 0.05)
+        self._last_emit_ts = 0.0
+        self._active = False
+        self._stream, self._is_tty = self._select_stream()
+
+    def maybe_render(
+        self,
+        *,
+        processed_bytes: int,
+        total_bytes: int,
+        file_index: int,
+        total_files: int,
+        file_name: str,
+        hands_seen: int,
+        hands_written: int,
+        hands_failed: int,
+        force: bool = False,
+    ) -> None:
+        if not self.enabled:
+            return
+        now = time.monotonic()
+        if not force and now - self._last_emit_ts < self.update_interval_seconds:
+            return
+        self._last_emit_ts = now
+        self._active = True
+
+        percent = 100.0 if total_bytes <= 0 else (processed_bytes / total_bytes) * 100.0
+        message = (
+            f"Progress {percent:6.2f}% | file {file_index}/{total_files} "
+            f"| hands {hands_seen} (ok {hands_written}, failed {hands_failed}) | {file_name}"
+        )
+        if self._is_tty:
+            self._stream.write(f"\r{message}")
+        else:
+            self._stream.write(f"{message}\n")
+        self._stream.flush()
+
+    def finish(self) -> None:
+        if self.enabled and self._active:
+            if self._is_tty:
+                self._stream.write("\n")
+                self._stream.flush()
+
+    def _select_stream(self) -> tuple[TextIO, bool]:
+        stderr_is_tty = hasattr(sys.stderr, "isatty") and sys.stderr.isatty()
+        if stderr_is_tty:
+            return sys.stderr, True
+        stdout_is_tty = hasattr(sys.stdout, "isatty") and sys.stdout.isatty()
+        if stdout_is_tty:
+            return sys.stdout, True
+        return sys.stdout, False

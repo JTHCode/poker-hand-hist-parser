@@ -32,6 +32,8 @@ class ParseConfig:
     currency: str | None = None
     spec_version: str = "1.4.7"
     internal_version: str = "1.0.0"
+    show_progress: bool = False
+    progress_update_interval_seconds: float = 0.5
 
 
 @dataclass(frozen=True)

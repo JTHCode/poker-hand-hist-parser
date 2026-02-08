@@ -55,6 +55,8 @@ python -m poker_parser parse <input...> --output <file> [options]
 - `--network-name <name>`
 - `--currency <ISO4217>`
 - `--errors <path>`: custom error output path (default `<output>.errors.jsonl`)
+- `--no-progress`: disable live progress indicator
+- `--progress-interval <seconds>`: progress refresh interval (default `0.5`)
 
 ## Example Commands
 

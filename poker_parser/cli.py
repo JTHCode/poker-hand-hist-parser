@@ -36,6 +36,8 @@ def main(argv: list[str] | None = None) -> int:
         currency=args.currency,
         spec_version="1.4.7",
         internal_version="1.0.0",
+        show_progress=not args.no_progress,
+        progress_update_interval_seconds=args.progress_interval,
     )
 
     summary = parse_files(input_paths, config)
@@ -82,6 +84,17 @@ def _build_parser() -> argparse.ArgumentParser:
     parse_parser.add_argument(
         "--errors",
         help="Error JSONL path (default: <output>.errors.jsonl).",
+    )
+    parse_parser.add_argument(
+        "--no-progress",
+        action="store_true",
+        help="Disable live progress output.",
+    )
+    parse_parser.add_argument(
+        "--progress-interval",
+        type=float,
+        default=0.5,
+        help="Progress refresh interval in seconds (default: 0.5).",
     )
     return parser
 
